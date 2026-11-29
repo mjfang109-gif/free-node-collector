@@ -20,9 +20,28 @@ dns:
   - https://1.1.1.1/dns-query
   - https://8.8.8.8/dns-query
 proxies:
-- name: NodeHub Channel
+- name: NodeHub 🇺🇸 US | | 9B4F83
+  type: vmess
+  server: 129.146.77.248
+  port: 39495
+  uuid: f836c736-87fc-4fde-aabc-00857ecdff3e
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: 129.146.77.248
+- name: NodeHub SS-95
+  type: ss
+  server: 95.215.201.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NodeHub VLESS-104
   type: vless
-  server: 104.26.12.54
+  server: 104.18.33.45
   port: 443
   uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
   tls: true
@@ -33,7 +52,45 @@ proxies:
     path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
     headers:
       Host: freeceshi6.frii.site
-- name: NodeHub Channel_1
+- name: NodeHub Tel
+  type: vless
+  server: 172.64.150.28
+  port: 443
+  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+  tls: true
+  network: ws
+  sni: freeceshi6.frii.site
+  servername: freeceshi6.frii.site
+  ws-opts:
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    headers:
+      Host: freeceshi6.frii.site
+- name: NodeHub SS-108
+  type: ss
+  server: 108.181.9.202
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: G5p6ww4o67HB
+- name: NodeHub SS-216
+  type: ss
+  server: 216.105.168.18
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: hCCWOcIsK5wrFz4OX70rWf
+- name: NodeHub Tel_1
+  type: vless
+  server: 104.18.20.69
+  port: 443
+  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+  tls: true
+  network: ws
+  sni: freeceshi6.frii.site
+  servername: freeceshi6.frii.site
+  ws-opts:
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2048
+    headers:
+      Host: freeceshi6.frii.site
+- name: NodeHub Channel
   type: vless
   server: 172.66.47.74
   port: 2083
@@ -44,19 +101,6 @@ proxies:
   servername: freeceshi6.frii.site
   ws-opts:
     path: /
-    headers:
-      Host: freeceshi6.frii.site
-- name: NodeHub VLESS-188
-  type: vless
-  server: 188.114.99.0
-  port: 443
-  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
-  tls: true
-  network: ws
-  sni: freeceshi6.frii.site
-  servername: freeceshi6.frii.site
-  ws-opts:
-    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
     headers:
       Host: freeceshi6.frii.site
 - name: NodeHub VLESS-172
@@ -72,21 +116,61 @@ proxies:
     path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
     headers:
       Host: freeceshi6.frii.site
-- name: NodeHub 🇺🇸 US-185.230.230.18-0059
-  type: ss
-  server: 185.230.230.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: NodeHub SS-45
-  type: ss
-  server: 45.86.51.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: NodeHub 🇨🇦 CA | | 5331AC
+- name: NodeHub VLESS-8
+  type: vless
+  server: 8.6.112.86
+  port: 443
+  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+  tls: true
+  network: ws
+  sni: freeceshi6.frii.site
+  servername: freeceshi6.frii.site
+  ws-opts:
+    path: /?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM
+    headers:
+      Host: freeceshi6.frii.site
+- name: NodeHub VLESS-104_1
+  type: vless
+  server: 104.16.148.244
+  port: 443
+  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+  tls: true
+  network: ws
+  sni: freeceshi6.frii.site
+  servername: freeceshi6.frii.site
+  ws-opts:
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    headers:
+      Host: freeceshi6.frii.site
+- name: NodeHub VLESS-172_1
+  type: vless
+  server: 172.64.154.211
+  port: 443
+  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+  tls: true
+  network: ws
+  sni: freeceshi6.frii.site
+  servername: freeceshi6.frii.site
+  ws-opts:
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    headers:
+      Host: freeceshi6.frii.site
+- name: NodeHub 🇨🇦 CA | | 7C97A1
   type: vmess
-  server: 172.64.229.21
+  server: 104.21.7.133
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: NodeHub 🇨🇦 CA | | 19FFC9
+  type: vmess
+  server: 104.17.136.198
   port: 443
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
@@ -94,7 +178,20 @@ proxies:
   tls: true
   network: ws
   ws-opts:
-    path: /ws?ed=2048
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: NodeHub 🇨🇦 CA | | F7EAED
+  type: vmess
+  server: 104.21.0.1
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: ws
+  ws-opts:
+    path: /ws
     headers:
       Host: vmess.lbw666.dpdns.org
 - name: NodeHub سرور 10
@@ -110,67 +207,6 @@ proxies:
     path: /ws
     headers:
       Host: vmess.lbw666.dpdns.org
-- name: NodeHub Channel_2
-  type: vless
-  server: 8.47.69.0
-  port: 443
-  uuid: 53580685-9d8b-42ca-9b84-c93765d9b952
-  tls: true
-  network: ws
-  sni: institutes-creativity-cards-affairs.trycloudflare.com
-  servername: institutes-creativity-cards-affairs.trycloudflare.com
-  ws-opts:
-    path: /vl-53580685
-    headers:
-      Host: institutes-creativity-cards-affairs.trycloudflare.com
-- name: NodeHub VLESS-170
-  type: vless
-  server: 170.114.45.6
-  port: 80
-  uuid: 9ce32242-557a-4d18-864d-c9c385b3dfa4
-  tls: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.learnpodedu.com
-- name: NodeHub 🇨🇦 CA | | 22A83C
-  type: vmess
-  server: 104.21.7.133
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  ws-opts:
-    path: /ws?ed=2048
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: NodeHub VLESS-141
-  type: vless
-  server: 141.193.213.20
-  port: 8443
-  uuid: 4d8d9640-7cc7-4c55-ba54-6ce0d1709541
-  tls: true
-  network: ws
-  sni: matrix.learnpodedu.com
-  servername: matrix.learnpodedu.com
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.learnpodedu.com
-- name: NodeHub VLESS-104
-  type: vless
-  server: 104.17.3.81
-  port: 80
-  uuid: fdd8f4d0-4500-11ef-8227-1577c1651679
-  tls: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: sg-vless-ws.bypass.id
 - name: NodeHub 🇨🇦 CA | | 1DFB48
   type: vmess
   server: 104.21.91.53
@@ -184,19 +220,214 @@ proxies:
     path: /lMnsZUN4/
     headers:
       Host: v2ray1.dozapp.xyz
-- name: NodeHub 🇨🇦 CA | | 19FFC9
+- name: NodeHub 233635 | = t.me/SOSkeyNET
   type: vmess
-  server: 104.17.136.198
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  server: 142.171.48.179
+  port: 28167
+  uuid: c495c82b-dca0-42df-a91b-a53db34185b8
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: gw.alicdn.com
+- name: NodeHub Channel_1
+  type: vless
+  server: 104.17.70.206
+  port: 8443
+  uuid: 3692de53-42e6-4aed-a522-40ec355dcd2f
+  tls: true
+  network: ws
+  sni: free.sahanwickramasinghe.com
+  servername: free.sahanwickramasinghe.com
+  ws-opts:
+    path: /?Telegram---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP
+    headers:
+      Host: free.sahanwickramasinghe.com
+- name: NodeHub Channel_2
+  type: vless
+  server: 104.27.97.42
+  port: 8443
+  uuid: 3692de53-42e6-4aed-a522-40ec355dcd2f
+  tls: true
+  network: ws
+  sni: free.sahanwickramasinghe.com
+  servername: free.sahanwickramasinghe.com
+  ws-opts:
+    path: /
+    headers:
+      Host: free.sahanwickramasinghe.com
+- name: NodeHub VLESS-139
+  type: vless
+  server: 139.64.235.7
+  port: 8443
+  uuid: 7967bf59-57e3-4cde-9898-527b0fe60022
+  tls: true
+  network: ws
+  sni: speed.dulacloud.store
+  servername: speed.dulacloud.store
+  ws-opts:
+    path: /dula?Telegram-WangCai2
+    headers:
+      Host: speed.dulacloud.store
+- name: NodeHub VLESS-172_2
+  type: vless
+  server: 172.67.130.57
+  port: 8443
+  uuid: cca722eb-3b14-40b3-992c-c83417640b6b
+  tls: true
+  network: ws
+  sni: cdn.safhesepid.ir
+  servername: cdn.safhesepid.ir
+  ws-opts:
+    path: /vless-ws
+    headers:
+      Host: cdn.safhesepid.ir
+- name: NodeHub VLESS-104_2
+  type: vless
+  server: 104.21.68.207
+  port: 8443
+  uuid: cca722eb-3b14-40b3-992c-c83417640b6b
+  tls: true
+  network: ws
+  sni: cdn.blankpaper.ir
+  servername: cdn.blankpaper.ir
+  ws-opts:
+    path: /vless-ws
+    headers:
+      Host: cdn.blankpaper.ir
+- name: NodeHub VLESS-46
+  type: vless
+  server: 46.202.30.7
+  port: 8443
+  uuid: 7967bf59-57e3-4cde-9898-527b0fe60022
+  tls: true
+  network: ws
+  sni: speed.dulacloud.store
+  servername: speed.dulacloud.store
+  ws-opts:
+    path: /dula?Telegram-WangCai2
+    headers:
+      Host: speed.dulacloud.store
+- name: NodeHub VLESS-141
+  type: vless
+  server: 141.193.213.20
+  port: 8443
+  uuid: 4d8d9640-7cc7-4c55-ba54-6ce0d1709541
+  tls: true
+  network: ws
+  sni: matrix.learnpodedu.com
+  servername: matrix.learnpodedu.com
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.learnpodedu.com
+- name: NodeHub VLESS-104_3
+  type: vless
+  server: 104.21.3.43
+  port: 8443
+  uuid: cca722eb-3b14-40b3-992c-c83417640b6b
+  tls: true
+  network: ws
+  sni: cdn.safhesepid.ir
+  servername: cdn.safhesepid.ir
+  ws-opts:
+    path: /vless-ws
+    headers:
+      Host: cdn.safhesepid.ir
+- name: NodeHub VLESS-141_1
+  type: vless
+  server: 141.193.213.21
+  port: 8443
+  uuid: 4d8d9640-7cc7-4c55-ba54-6ce0d1709541
+  tls: true
+  network: ws
+  sni: matrix.learnpodedu.com
+  servername: matrix.learnpodedu.com
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.learnpodedu.com
+- name: NodeHub 🇨🇦 CA | | F55EB4
+  type: vmess
+  server: 172.64.155.209
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
   cipher: auto
   tls: true
   network: ws
   ws-opts:
-    path: /ws
+    path: /lMnsZUN4/
     headers:
-      Host: vmess.lbw666.dpdns.org
+      Host: v2ray1.dozapp.xyz
+- name: NodeHub 🇨🇦 CA | | F993D0
+  type: vmess
+  server: 104.18.0.1
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: NodeHub 🇨🇦 CA | | 89FD67
+  type: vmess
+  server: 104.24.0.1
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: NodeHub 🇺🇸 US | | AC3ED6
+  type: vmess
+  server: 188.114.99.137
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: NodeHub [OpenRay] XX-1411
+  type: vmess
+  server: 172.66.0.1
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: NodeHub VLESS-188
+  type: vless
+  server: 188.114.97.1
+  port: 443
+  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
+  tls: true
+  network: ws
+  sni: orc.a56.me
+  servername: orc.a56.me
+  ws-opts:
+    path: /cdnws
+    headers:
+      Host: orc.a56.me
 proxy-groups:
 - name: NodeHub - 🚀 节点选择
   type: select
@@ -204,42 +435,78 @@ proxy-groups:
   - NodeHub - ♻️ 自动选择
   - NodeHub - 🔮 故障转移
   - DIRECT
-  - NodeHub Channel
-  - NodeHub Channel_1
-  - NodeHub VLESS-188
-  - NodeHub VLESS-172
-  - NodeHub 🇺🇸 US-185.230.230.18-0059
-  - NodeHub SS-45
-  - NodeHub 🇨🇦 CA | | 5331AC
-  - NodeHub سرور 10
-  - NodeHub Channel_2
-  - NodeHub VLESS-170
-  - NodeHub 🇨🇦 CA | | 22A83C
-  - NodeHub VLESS-141
+  - NodeHub 🇺🇸 US | | 9B4F83
+  - NodeHub SS-95
   - NodeHub VLESS-104
-  - NodeHub 🇨🇦 CA | | 1DFB48
+  - NodeHub Tel
+  - NodeHub SS-108
+  - NodeHub SS-216
+  - NodeHub Tel_1
+  - NodeHub Channel
+  - NodeHub VLESS-172
+  - NodeHub VLESS-8
+  - NodeHub VLESS-104_1
+  - NodeHub VLESS-172_1
+  - NodeHub 🇨🇦 CA | | 7C97A1
   - NodeHub 🇨🇦 CA | | 19FFC9
+  - NodeHub 🇨🇦 CA | | F7EAED
+  - NodeHub سرور 10
+  - NodeHub 🇨🇦 CA | | 1DFB48
+  - NodeHub 233635 | = t.me/SOSkeyNET
+  - NodeHub Channel_1
+  - NodeHub Channel_2
+  - NodeHub VLESS-139
+  - NodeHub VLESS-172_2
+  - NodeHub VLESS-104_2
+  - NodeHub VLESS-46
+  - NodeHub VLESS-141
+  - NodeHub VLESS-104_3
+  - NodeHub VLESS-141_1
+  - NodeHub 🇨🇦 CA | | F55EB4
+  - NodeHub 🇨🇦 CA | | F993D0
+  - NodeHub 🇨🇦 CA | | 89FD67
+  - NodeHub 🇺🇸 US | | AC3ED6
+  - NodeHub [OpenRay] XX-1411
+  - NodeHub VLESS-188
 - name: NodeHub - ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies: &id001
-  - NodeHub Channel
-  - NodeHub Channel_1
-  - NodeHub VLESS-188
-  - NodeHub VLESS-172
-  - NodeHub 🇺🇸 US-185.230.230.18-0059
-  - NodeHub SS-45
-  - NodeHub 🇨🇦 CA | | 5331AC
-  - NodeHub سرور 10
-  - NodeHub Channel_2
-  - NodeHub VLESS-170
-  - NodeHub 🇨🇦 CA | | 22A83C
-  - NodeHub VLESS-141
+  - NodeHub 🇺🇸 US | | 9B4F83
+  - NodeHub SS-95
   - NodeHub VLESS-104
-  - NodeHub 🇨🇦 CA | | 1DFB48
+  - NodeHub Tel
+  - NodeHub SS-108
+  - NodeHub SS-216
+  - NodeHub Tel_1
+  - NodeHub Channel
+  - NodeHub VLESS-172
+  - NodeHub VLESS-8
+  - NodeHub VLESS-104_1
+  - NodeHub VLESS-172_1
+  - NodeHub 🇨🇦 CA | | 7C97A1
   - NodeHub 🇨🇦 CA | | 19FFC9
+  - NodeHub 🇨🇦 CA | | F7EAED
+  - NodeHub سرور 10
+  - NodeHub 🇨🇦 CA | | 1DFB48
+  - NodeHub 233635 | = t.me/SOSkeyNET
+  - NodeHub Channel_1
+  - NodeHub Channel_2
+  - NodeHub VLESS-139
+  - NodeHub VLESS-172_2
+  - NodeHub VLESS-104_2
+  - NodeHub VLESS-46
+  - NodeHub VLESS-141
+  - NodeHub VLESS-104_3
+  - NodeHub VLESS-141_1
+  - NodeHub 🇨🇦 CA | | F55EB4
+  - NodeHub 🇨🇦 CA | | F993D0
+  - NodeHub 🇨🇦 CA | | 89FD67
+  - NodeHub 🇺🇸 US | | AC3ED6
+  - NodeHub [OpenRay] XX-1411
+  - NodeHub VLESS-188
 - name: NodeHub - 🔮 故障转移
   type: fallback
   url: http://www.gstatic.com/generate_204
@@ -249,15 +516,19 @@ proxy-groups:
   type: select
   proxies:
   - NodeHub - 🚀 节点选择
-  - NodeHub 🇨🇦 CA | | 5331AC
-  - NodeHub 🇨🇦 CA | | 22A83C
-  - NodeHub 🇨🇦 CA | | 1DFB48
+  - NodeHub 🇨🇦 CA | | 7C97A1
   - NodeHub 🇨🇦 CA | | 19FFC9
+  - NodeHub 🇨🇦 CA | | F7EAED
+  - NodeHub 🇨🇦 CA | | 1DFB48
+  - NodeHub 🇨🇦 CA | | F55EB4
+  - NodeHub 🇨🇦 CA | | F993D0
+  - NodeHub 🇨🇦 CA | | 89FD67
 - name: NodeHub - 🌍 US
   type: select
   proxies:
   - NodeHub - 🚀 节点选择
-  - NodeHub 🇺🇸 US-185.230.230.18-0059
+  - NodeHub 🇺🇸 US | | 9B4F83
+  - NodeHub 🇺🇸 US | | AC3ED6
 rules:
 - DOMAIN-SUFFIX,google.com,🚀 节点选择
 - DOMAIN-SUFFIX,googleapis.com,🚀 节点选择
