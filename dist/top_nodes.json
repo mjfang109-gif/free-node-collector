@@ -1,74 +1,146 @@
 [
   {
-    "protocol": "ss",
-    "location": "未知",
-    "ip": "172.111.38.72",
-    "port": 19999,
-    "latency_ms": 20,
-    "speed_mbps": 58.86,
-    "name": "NodeHub SS-172"
-  },
-  {
-    "protocol": "ss",
-    "location": "未知",
-    "ip": "185.230.230.18",
-    "port": 19999,
-    "latency_ms": 25,
-    "speed_mbps": 186.44,
-    "name": "NodeHub SS-185"
-  },
-  {
-    "protocol": "ss",
-    "location": "未知",
-    "ip": "45.86.51.18",
-    "port": 19999,
-    "latency_ms": 37,
-    "speed_mbps": 202.04,
-    "name": "NodeHub SS-45"
+    "protocol": "vmess",
+    "location": "CA",
+    "ip": "104.21.7.133",
+    "port": 80,
+    "latency_ms": 54,
+    "speed_mbps": 1.06,
+    "name": "NodeHub 🇨🇦 CA | | 7C97A1"
   },
   {
     "protocol": "vless",
     "location": "未知",
-    "ip": "141.193.213.21",
+    "ip": "45.135.235.255",
+    "port": 443,
+    "latency_ms": 63,
+    "speed_mbps": 68.91,
+    "name": "NodeHub 🟢39"
+  },
+  {
+    "protocol": "vless",
+    "location": "未知",
+    "ip": "104.19.173.68",
+    "port": 8080,
+    "latency_ms": 70,
+    "speed_mbps": 32.05,
+    "name": "NodeHub VLESS-104"
+  },
+  {
+    "protocol": "vless",
+    "location": "未知",
+    "ip": "185.18.250.2",
+    "port": 443,
+    "latency_ms": 71,
+    "speed_mbps": 77.32,
+    "name": "NodeHub VLESS-185"
+  },
+  {
+    "protocol": "vless",
+    "location": "未知",
+    "ip": "190.93.244.166",
+    "port": 2096,
+    "latency_ms": 85,
+    "speed_mbps": 30.54,
+    "name": "NodeHub VLESS-190"
+  },
+  {
+    "protocol": "vless",
+    "location": "未知",
+    "ip": "8.47.69.0",
+    "port": 443,
+    "latency_ms": 141,
+    "speed_mbps": 0,
+    "name": "NodeHub Channel"
+  },
+  {
+    "protocol": "vmess",
+    "location": "CA",
+    "ip": "104.18.0.1",
     "port": 8443,
-    "latency_ms": 188,
-    "speed_mbps": 28.5,
-    "name": "NodeHub تو"
+    "latency_ms": 409,
+    "speed_mbps": 0.3178515625,
+    "name": "NodeHub 🇨🇦 CA | | F993D0"
+  },
+  {
+    "protocol": "vmess",
+    "location": "CA",
+    "ip": "172.64.229.21",
+    "port": 443,
+    "latency_ms": 449,
+    "speed_mbps": 0,
+    "name": "NodeHub 🇨🇦 CA | | 8B1289"
   },
   {
     "protocol": "vless",
     "location": "未知",
     "ip": "170.114.45.6",
     "port": 8080,
-    "latency_ms": 402,
-    "speed_mbps": 12.86,
+    "latency_ms": 453,
+    "speed_mbps": 8.96,
     "name": "NodeHub VLESS-170"
   },
   {
     "protocol": "vless",
     "location": "未知",
-    "ip": "170.114.45.6",
+    "ip": "104.21.219.160",
+    "port": 443,
+    "latency_ms": 463,
+    "speed_mbps": 0,
+    "name": "NodeHub VLESS-104"
+  },
+  {
+    "protocol": "vmess",
+    "location": "CA",
+    "ip": "104.24.0.1",
+    "port": 8443,
+    "latency_ms": 563,
+    "speed_mbps": 0.361982421875,
+    "name": "NodeHub 🇨🇦 CA | | 89FD67"
+  },
+  {
+    "protocol": "vmess",
+    "location": "CA",
+    "ip": "172.67.167.78",
+    "port": 8443,
+    "latency_ms": 571,
+    "speed_mbps": 0,
+    "name": "NodeHub 🇨🇦 CA | | 5D7454"
+  },
+  {
+    "protocol": "vmess",
+    "location": "US",
+    "ip": "188.114.99.137",
+    "port": 8443,
+    "latency_ms": 747,
+    "speed_mbps": 0.36509765625,
+    "name": "NodeHub 🇺🇸 US | | 6266BD"
+  },
+  {
+    "protocol": "vmess",
+    "location": "CA",
+    "ip": "104.21.0.1",
+    "port": 8443,
+    "latency_ms": 968,
+    "speed_mbps": 0.4253125,
+    "name": "NodeHub 🇨🇦 CA | | 5A4804"
+  },
+  {
+    "protocol": "vmess",
+    "location": "US",
+    "ip": "188.114.99.137",
     "port": 80,
-    "latency_ms": 616,
-    "speed_mbps": 0.376748046875,
-    "name": "NodeHub VLESS-170"
+    "latency_ms": 1387,
+    "speed_mbps": 0,
+    "name": "NodeHub 🇺🇸 US | | 0FC585"
   },
   {
     "protocol": "vmess",
     "location": "未知",
-    "ip": "172.66.0.1",
+    "ip": "104.27.0.1",
     "port": 443,
-    "latency_ms": 738,
+    "latency_ms": 1433,
     "speed_mbps": 0,
-    "name": "NodeHub سرور 10"
-  },
-  {
-    "protocol": "vless",
-    "location": "未知",
-    "ip": "104.27.97.42",
-    "port": 8443,
-    "latency_ms": 849,
-    "speed_mbps": 1.05,
-    "name": "NodeHub Channel"
+    "name": "NodeHub سرور 8"
   }
 ]
