@@ -20,108 +20,92 @@ dns:
   - https://1.1.1.1/dns-query
   - https://8.8.8.8/dns-query
 proxies:
-- name: NodeHub 🇨🇦 CA | | 7C97A1
+- name: NodeHub 🇺🇸 US_23
   type: vmess
-  server: 104.21.7.133
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  server: 67.220.95.3
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
   tls: false
+  network: tcp
+- name: NodeHub SS-38
+  type: ss
+  server: 38.107.226.140
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NodeHub SS-45
+  type: ss
+  server: 45.86.51.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NodeHub VLESS-8
+  type: vless
+  server: 8.6.112.0
+  port: 443
+  uuid: 369686d3-3758-42e6-af32-36fcc2f425dc
+  tls: true
+  network: ws
+  sni: worker3.laneje8316.workers.dev
+  servername: worker3.laneje8316.workers.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: worker3.laneje8316.workers.dev
+- name: NodeHub VLESS-154
+  type: vless
+  server: 154.197.64.252
+  port: 443
+  uuid: be5fa620-fe55-4e34-87fb-c6b50c0b90c9
+  tls: true
+  network: ws
+  sni: worker3.fosexej7666.workers.dev
+  servername: worker3.fosexej7666.workers.dev
+  ws-opts:
+    path: /LOGZPldfDGZEtuMh
+    headers:
+      Host: worker3.fosexej7666.workers.dev
+- name: NodeHub 🇺🇸 US | | DB92F1
+  type: vmess
+  server: 104.21.7.133
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  tls: true
   network: ws
   ws-opts:
     path: /ws
     headers:
       Host: vmess.lbw666.dpdns.org
-- name: NodeHub 🟢39
+- name: NodeHub VLESS-141
   type: vless
-  server: 45.135.235.255
-  port: 443
-  uuid: 0b7337bf-dcff-432b-9ec6-b4fb6d22fc92
-  tls: true
-  network: ws
-  sni: worker3.fivon81984.workers.dev
-  servername: worker3.fivon81984.workers.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: worker3.fivon81984.workers.dev
-- name: NodeHub VLESS-104
-  type: vless
-  server: 104.19.173.68
-  port: 8080
-  uuid: 2500e602-671c-4654-a602-c518b7282167
-  tls: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 2639w-throbbing-band-3840.xphnn6jp.workers.dev
-- name: NodeHub VLESS-185
-  type: vless
-  server: 185.18.250.2
-  port: 443
-  uuid: af3631e1-b5ca-430c-8d1c-bf6ea25041f4
-  tls: true
-  network: ws
-  sni: worker3.fotatoc62553.workers.dev
-  servername: worker3.fotatoc62553.workers.dev
-  ws-opts:
-    path: /ZSwEHuFy9lC7zgDp
-    headers:
-      Host: worker3.fotatoc62553.workers.dev
-- name: NodeHub VLESS-190
-  type: vless
-  server: 190.93.244.166
-  port: 2096
-  uuid: b2853d19-fada-44dc-8d44-967d1af122e0
-  tls: true
-  network: ws
-  sni: wQa3mioJJR8fYoZhIui--su3-UCG1GDx.pages.DEv
-  servername: wQa3mioJJR8fYoZhIui--su3-UCG1GDx.pages.DEv
-  ws-opts:
-    path: /eyJqdW5rIjoiWmFzVk5rd2siLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByZWZpeCIsInBhbmVsSVBzIjpbIlsyYTAyOjg5ODoxNDY6NjQ6Ol0iXX0=
-    headers:
-      Host: wqa3miojjr8fyozhiui--su3-ucg1gdx.pages.dev
-- name: NodeHub Channel
-  type: vless
-  server: 8.47.69.0
-  port: 443
-  uuid: 53580685-9d8b-42ca-9b84-c93765d9b952
-  tls: true
-  network: ws
-  sni: institutes-creativity-cards-affairs.trycloudflare.com
-  servername: institutes-creativity-cards-affairs.trycloudflare.com
-  ws-opts:
-    path: /vl-53580685
-    headers:
-      Host: institutes-creativity-cards-affairs.trycloudflare.com
-- name: NodeHub 🇨🇦 CA | | F993D0
-  type: vmess
-  server: 104.18.0.1
+  server: 141.193.213.21
   port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
+  uuid: c9b4fb55-1634-436f-beb7-3b1db5b0131d
   tls: true
   network: ws
+  sni: free-server.techsonic.dev
+  servername: free-server.techsonic.dev
   ws-opts:
-    path: /lMnsZUN4/
+    path: /free-server.techsonic.dev
     headers:
-      Host: v2ray1.dozapp.xyz
-- name: NodeHub 🇨🇦 CA | | 8B1289
-  type: vmess
-  server: 172.64.229.21
+      Host: free-server.techsonic.dev
+- name: NodeHub تو
+  type: vless
+  server: 216.24.57.15
   port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
+  uuid: 2ee0d2aa-867e-a77e-9538-2edfc0b242aa
   tls: true
   network: ws
+  sni: four04-rd37.onrender.com
+  servername: four04-rd37.onrender.com
   ws-opts:
-    path: /ws?ed=2048
+    path: /ws/2ee0d2aa-867e-a77e-9538-2edfc0b242aafp=chromefp=chrome
     headers:
-      Host: vmess.lbw666.dpdns.org
+      Host: four04-rd37.onrender.com
 - name: NodeHub VLESS-170
   type: vless
   server: 170.114.45.6
@@ -133,22 +117,22 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: NodeHub VLESS-104_1
-  type: vless
-  server: 104.21.219.160
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- name: NodeHub 235780 | = t.me/SOSkeyNET
+  type: vmess
+  server: 141.193.213.20
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
   tls: true
   network: ws
-  sni: jp3.yohototo.top
-  servername: jp3.yohototo.top
   ws-opts:
-    path: /tyxyws
+    path: /
     headers:
-      Host: jp3.yohototo.top
-- name: NodeHub 🇨🇦 CA | | 89FD67
+      Host: matrix.phonicsindia.mobi
+- name: NodeHub 🇺🇸 US | | C65974
   type: vmess
-  server: 104.24.0.1
+  server: 172.64.80.1
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
@@ -159,61 +143,9 @@ proxies:
     path: /lMnsZUN4/
     headers:
       Host: v2ray1.dozapp.xyz
-- name: NodeHub 🇨🇦 CA | | 5D7454
+- name: NodeHub سرور 10
   type: vmess
-  server: 172.67.167.78
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: NodeHub 🇺🇸 US | | 6266BD
-  type: vmess
-  server: 188.114.99.137
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: NodeHub 🇨🇦 CA | | 5A4804
-  type: vmess
-  server: 104.21.0.1
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: NodeHub 🇺🇸 US | | 0FC585
-  type: vmess
-  server: 188.114.99.137
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: NodeHub سرور 8
-  type: vmess
-  server: 104.27.0.1
+  server: 172.66.0.1
   port: 443
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
@@ -224,6 +156,32 @@ proxies:
     path: /ws
     headers:
       Host: vmess.lbw666.dpdns.org
+- name: NodeHub 235682 | = t.me/SOSkeyNET
+  type: vmess
+  server: 104.21.91.53
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: NodeHub [OpenRay] XX-1353
+  type: vmess
+  server: 172.66.0.1
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
 proxy-groups:
 - name: NodeHub - 🚀 节点选择
   type: select
@@ -231,65 +189,63 @@ proxy-groups:
   - NodeHub - ♻️ 自动选择
   - NodeHub - 🔮 故障转移
   - DIRECT
-  - NodeHub 🇨🇦 CA | | 7C97A1
-  - NodeHub 🟢39
-  - NodeHub VLESS-104
-  - NodeHub VLESS-185
-  - NodeHub VLESS-190
-  - NodeHub Channel
-  - NodeHub 🇨🇦 CA | | F993D0
-  - NodeHub 🇨🇦 CA | | 8B1289
+  - NodeHub 🇺🇸 US_23
+  - NodeHub SS-38
+  - NodeHub SS-45
+  - NodeHub VLESS-8
+  - NodeHub VLESS-154
+  - NodeHub 🇺🇸 US | | DB92F1
+  - NodeHub VLESS-141
+  - NodeHub تو
   - NodeHub VLESS-170
-  - NodeHub VLESS-104_1
-  - NodeHub 🇨🇦 CA | | 89FD67
-  - NodeHub 🇨🇦 CA | | 5D7454
-  - NodeHub 🇺🇸 US | | 6266BD
-  - NodeHub 🇨🇦 CA | | 5A4804
-  - NodeHub 🇺🇸 US | | 0FC585
-  - NodeHub سرور 8
+  - NodeHub 235780 | = t.me/SOSkeyNET
+  - NodeHub 🇺🇸 US | | C65974
+  - NodeHub سرور 10
+  - NodeHub 235682 | = t.me/SOSkeyNET
+  - NodeHub [OpenRay] XX-1353
 - name: NodeHub - ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies: &id001
-  - NodeHub 🇨🇦 CA | | 7C97A1
-  - NodeHub 🟢39
-  - NodeHub VLESS-104
-  - NodeHub VLESS-185
-  - NodeHub VLESS-190
-  - NodeHub Channel
-  - NodeHub 🇨🇦 CA | | F993D0
-  - NodeHub 🇨🇦 CA | | 8B1289
+  - NodeHub 🇺🇸 US_23
+  - NodeHub SS-38
+  - NodeHub SS-45
+  - NodeHub VLESS-8
+  - NodeHub VLESS-154
+  - NodeHub 🇺🇸 US | | DB92F1
+  - NodeHub VLESS-141
+  - NodeHub تو
   - NodeHub VLESS-170
-  - NodeHub VLESS-104_1
-  - NodeHub 🇨🇦 CA | | 89FD67
-  - NodeHub 🇨🇦 CA | | 5D7454
-  - NodeHub 🇺🇸 US | | 6266BD
-  - NodeHub 🇨🇦 CA | | 5A4804
-  - NodeHub 🇺🇸 US | | 0FC585
-  - NodeHub سرور 8
+  - NodeHub 235780 | = t.me/SOSkeyNET
+  - NodeHub 🇺🇸 US | | C65974
+  - NodeHub سرور 10
+  - NodeHub 235682 | = t.me/SOSkeyNET
+  - NodeHub [OpenRay] XX-1353
 - name: NodeHub - 🔮 故障转移
   type: fallback
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies: *id001
-- name: NodeHub - 🌍 CA
+- name: NodeHub - 🐌 低速节点
   type: select
   proxies:
   - NodeHub - 🚀 节点选择
-  - NodeHub 🇨🇦 CA | | 7C97A1
-  - NodeHub 🇨🇦 CA | | F993D0
-  - NodeHub 🇨🇦 CA | | 8B1289
-  - NodeHub 🇨🇦 CA | | 89FD67
-  - NodeHub 🇨🇦 CA | | 5D7454
-  - NodeHub 🇨🇦 CA | | 5A4804
-- name: NodeHub - 🌍 US
-  type: select
-  proxies:
-  - NodeHub - 🚀 节点选择
-  - NodeHub 🇺🇸 US | | 6266BD
-  - NodeHub 🇺🇸 US | | 0FC585
+  - NodeHub 🇺🇸 US_23
+  - NodeHub SS-38
+  - NodeHub SS-45
+  - NodeHub VLESS-8
+  - NodeHub VLESS-154
+  - NodeHub 🇺🇸 US | | DB92F1
+  - NodeHub VLESS-141
+  - NodeHub تو
+  - NodeHub VLESS-170
+  - NodeHub 235780 | = t.me/SOSkeyNET
+  - NodeHub 🇺🇸 US | | C65974
+  - NodeHub سرور 10
+  - NodeHub 235682 | = t.me/SOSkeyNET
+  - NodeHub [OpenRay] XX-1353
 rules:
 - DOMAIN-SUFFIX,google.com,🚀 节点选择
 - DOMAIN-SUFFIX,googleapis.com,🚀 节点选择
