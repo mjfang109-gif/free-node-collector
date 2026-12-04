@@ -1,47 +1,65 @@
 [
   {
-    "protocol": "vmess",
-    "location": "US",
-    "ip": "188.114.99.137",
-    "port": 80,
-    "latency_ms": 164,
-    "speed_mbps": 1.65,
-    "name": "NodeHub 🇺🇸 US | | 0FC585"
+    "protocol": "vless",
+    "location": "未知",
+    "ip": "104.20.0.89",
+    "port": 2053,
+    "latency_ms": 41,
+    "speed_mbps": 147.0,
+    "name": "NodeHub VLESS-104"
   },
   {
-    "protocol": "vmess",
-    "location": "US",
-    "ip": "172.66.203.67",
+    "protocol": "vless",
+    "location": "未知",
+    "ip": "170.114.52.2",
     "port": 443,
-    "latency_ms": 229,
-    "speed_mbps": 0,
-    "name": "NodeHub 🇺🇸 US28"
+    "latency_ms": 372,
+    "speed_mbps": 16.34,
+    "name": "NodeHub VLESS-170"
   },
   {
     "protocol": "vmess",
     "location": "US",
-    "ip": "172.67.187.145",
-    "port": 80,
-    "latency_ms": 411,
-    "speed_mbps": 0,
-    "name": "NodeHub 🇺🇸 US | | 0AD519"
+    "ip": "141.193.213.21",
+    "port": 8443,
+    "latency_ms": 390,
+    "speed_mbps": 16.39,
+    "name": "NodeHub 🇺🇸 US | | 53C905"
   },
   {
-    "protocol": "vmess",
-    "location": "CA",
-    "ip": "188.114.97.6",
-    "port": 80,
-    "latency_ms": 928,
-    "speed_mbps": 2.14,
-    "name": "NodeHub 🇨🇦 CA | | 101470"
+    "protocol": "vless",
+    "location": "未知",
+    "ip": "104.18.30.133",
+    "port": 8080,
+    "latency_ms": 507,
+    "speed_mbps": 13.01,
+    "name": "NodeHub VLESS-104"
+  },
+  {
+    "protocol": "vless",
+    "location": "未知",
+    "ip": "162.159.140.245",
+    "port": 2052,
+    "latency_ms": 690,
+    "speed_mbps": 0,
+    "name": "NodeHub VLESS-162"
+  },
+  {
+    "protocol": "vless",
+    "location": "未知",
+    "ip": "172.64.155.209",
+    "port": 443,
+    "latency_ms": 798,
+    "speed_mbps": 0.589677734375,
+    "name": "NodeHub VLESS-172"
   },
   {
     "protocol": "vmess",
     "location": "未知",
-    "ip": "104.27.0.1",
-    "port": 443,
-    "latency_ms": 2148,
+    "ip": "104.17.77.77",
+    "port": 8443,
+    "latency_ms": 895,
     "speed_mbps": 0,
-    "name": "NodeHub سرور 8"
+    "name": "NodeHub ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = ɴᴇᴛ🧸"
   }
 ]
