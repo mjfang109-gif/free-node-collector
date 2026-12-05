@@ -20,6 +20,12 @@ dns:
   - https://1.1.1.1/dns-query
   - https://8.8.8.8/dns-query
 proxies:
+- name: NodeHub SS-38
+  type: ss
+  server: 38.107.226.140
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: NodeHub VLESS-104
   type: vless
   server: 104.20.0.89
@@ -33,69 +39,15 @@ proxies:
     path: /
     headers:
       Host: farsnewsir.pages.dev
-- name: NodeHub 0684 | JoinConfigV2RayNG
+- name: NodeHub کانال ما
   type: vmess
-  server: 188.114.99.137
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  server: 67.220.95.3
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
-  tls: true
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: NodeHub VLESS-172
-  type: vless
-  server: 172.64.155.209
-  port: 443
-  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
-  tls: true
-  network: ws
-  sni: sinavm2.soft10.ir
-  servername: sinavm2.soft10.ir
-  ws-opts:
-    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
-    headers:
-      Host: sinavm2.soft10.ir
-- name: NodeHub VLESS-104_1
-  type: vless
-  server: 104.18.30.133
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   tls: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: NodeHub Tel
-  type: vless
-  server: 104.24.92.11
-  port: 2087
-  uuid: 71748931-046a-4b26-a61f-81f87950fda5
-  tls: true
-  network: ws
-  sni: vpn.parsvisit.org
-  servername: vpn.parsvisit.org
-  ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
-    headers:
-      Host: vpn.parsvisit.org
-- name: NodeHub سرور 8
-  type: vmess
-  server: 104.27.0.1
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
+  network: tcp
 - name: NodeHub سرور 10
   type: vmess
   server: 172.66.0.1
@@ -109,9 +61,9 @@ proxies:
     path: /ws
     headers:
       Host: vmess.lbw666.dpdns.org
-- name: NodeHub 0019 | Join
+- name: NodeHub 0631 | Join
   type: vmess
-  server: 104.17.136.198
+  server: 172.64.229.21
   port: 443
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
@@ -122,7 +74,226 @@ proxies:
     path: /ws
     headers:
       Host: vmess.lbw666.dpdns.org
-- name: NodeHub Tel_1
+- name: NodeHub VLESS-104_1
+  type: vless
+  server: 104.17.148.22
+  port: 80
+  uuid: 9f1d1576-30a9-4234-a268-0c9156abdb95
+  tls: false
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: fi.dokhtarekhob.my.id
+- name: NodeHub VLESS-104_2
+  type: vless
+  server: 104.18.2.2
+  port: 80
+  uuid: 9f1d1576-30a9-4234-a268-0c9156abdb95
+  tls: false
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: fi.dokhtarekhob.my.id
+- name: NodeHub VLESS-172
+  type: vless
+  server: 172.67.188.168
+  port: 80
+  uuid: 9f1d1576-30a9-4234-a268-0c9156abdb95
+  tls: false
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: fi.dokhtarekhob.my.id
+- name: NodeHub VLESS-104_3
+  type: vless
+  server: 104.26.10.228
+  port: 80
+  uuid: 9f1d1576-30a9-4234-a268-0c9156abdb95
+  tls: false
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: fi.dokhtarekhob.my.id
+- name: NodeHub VLESS-8
+  type: vless
+  server: 8.6.112.0
+  port: 443
+  uuid: 2e52995e-daf9-55cf-8040-117616f60ef5
+  tls: true
+  network: ws
+  sni: pl1.v2less.site
+  servername: pl1.v2less.site
+  ws-opts:
+    path: /vless
+    headers:
+      Host: pl1.v2less.site
+- name: NodeHub VLESS-104_4
+  type: vless
+  server: 104.21.57.43
+  port: 80
+  uuid: 9f1d1576-30a9-4234-a268-0c9156abdb95
+  tls: false
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: fi.dokhtarekhob.my.id
+- name: NodeHub سرور 8
+  type: vmess
+  server: 104.27.0.1
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: NodeHub VLESS-172_1
+  type: vless
+  server: 172.64.155.209
+  port: 443
+  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
+  tls: true
+  network: ws
+  sni: sinavm2.soft10.ir
+  servername: sinavm2.soft10.ir
+  ws-opts:
+    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
+    headers:
+      Host: sinavm2.soft10.ir
+- name: NodeHub VLESS-104_5
+  type: vless
+  server: 104.17.0.1
+  port: 2052
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  tls: false
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: NodeHub VLESS-104_6
+  type: vless
+  server: 104.26.13.31
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: NodeHub VLESS-172_2
+  type: vless
+  server: 172.67.68.157
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: NodeHub ᴛᴇʟᴇɢʀᴀᴍ
+  type: vless
+  server: 104.18.21.69
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: NodeHub VLESS-104_7
+  type: vless
+  server: 104.26.13.54
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: NodeHub ConfigV2RayNG
+  type: vmess
+  server: 104.21.57.84
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: NodeHub VLESS-188
+  type: vless
+  server: 188.114.99.0
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: NodeHub ᴛᴇʟᴇɢʀᴀᴍ_1
+  type: vless
+  server: 104.26.12.31
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: NodeHub VLESS-104_8
+  type: vless
+  server: 104.18.30.133
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: NodeHub VLESS-104_9
+  type: vless
+  server: 104.20.6.134
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: NodeHub 🇺🇸 US | | 5A4804
+  type: vmess
+  server: 104.21.0.1
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: NodeHub Tel
   type: vmess
   server: 141.193.213.21
   port: 8443
@@ -135,6 +306,19 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
+- name: NodeHub 0516 | Join
+  type: vmess
+  server: 172.67.161.144
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
 - name: NodeHub VLESS-170
   type: vless
   server: 170.114.52.2
@@ -148,7 +332,18 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: NodeHub 0290 | JoinConfigV2RayNG
+- name: NodeHub VLESS-162
+  type: vless
+  server: 162.159.140.245
+  port: 2052
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  tls: false
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: NodeHub 🇨🇦 CA | | 213182
   type: vmess
   server: 188.114.96.3
   port: 8443
@@ -161,82 +356,6 @@ proxies:
     path: /lMnsZUN4/
     headers:
       Host: v2ray1.dozapp.xyz
-- name: NodeHub 🇺🇸 US | | 00D015
-  type: vmess
-  server: 104.21.80.180
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: NodeHub 0905 | Join
-  type: vmess
-  server: 104.24.0.1
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: NodeHub 🇺🇸 US | | 3D3EA3
-  type: vmess
-  server: 104.19.250.20
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: NodeHub 🇺🇸 US | | D39A6C
-  type: vmess
-  server: 172.66.0.1
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: NodeHub ConfigV2RayNG
-  type: vmess
-  server: 172.64.155.209
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: NodeHub VLESS-162
-  type: vless
-  server: 162.159.140.245
-  port: 2052
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  tls: false
-  network: ws
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
 proxy-groups:
 - name: NodeHub - 🚀 节点选择
   type: select
@@ -244,72 +363,85 @@ proxy-groups:
   - NodeHub - ♻️ 自动选择
   - NodeHub - 🔮 故障转移
   - DIRECT
+  - NodeHub SS-38
   - NodeHub VLESS-104
-  - NodeHub 0684 | JoinConfigV2RayNG
-  - NodeHub VLESS-172
-  - NodeHub VLESS-104_1
-  - NodeHub Tel
-  - NodeHub سرور 8
+  - NodeHub کانال ما
   - NodeHub سرور 10
-  - NodeHub 0019 | Join
-  - NodeHub Tel_1
-  - NodeHub VLESS-170
-  - NodeHub 0290 | JoinConfigV2RayNG
-  - NodeHub 🇺🇸 US | | 00D015
-  - NodeHub 0905 | Join
-  - NodeHub 🇺🇸 US | | 3D3EA3
-  - NodeHub 🇺🇸 US | | D39A6C
+  - NodeHub 0631 | Join
+  - NodeHub VLESS-104_1
+  - NodeHub VLESS-104_2
+  - NodeHub VLESS-172
+  - NodeHub VLESS-104_3
+  - NodeHub VLESS-8
+  - NodeHub VLESS-104_4
+  - NodeHub سرور 8
+  - NodeHub VLESS-172_1
+  - NodeHub VLESS-104_5
+  - NodeHub VLESS-104_6
+  - NodeHub VLESS-172_2
+  - NodeHub ᴛᴇʟᴇɢʀᴀᴍ
+  - NodeHub VLESS-104_7
   - NodeHub ConfigV2RayNG
+  - NodeHub VLESS-188
+  - NodeHub ᴛᴇʟᴇɢʀᴀᴍ_1
+  - NodeHub VLESS-104_8
+  - NodeHub VLESS-104_9
+  - NodeHub 🇺🇸 US | | 5A4804
+  - NodeHub Tel
+  - NodeHub 0516 | Join
+  - NodeHub VLESS-170
   - NodeHub VLESS-162
+  - NodeHub 🇨🇦 CA | | 213182
 - name: NodeHub - ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies: &id001
+  - NodeHub SS-38
   - NodeHub VLESS-104
-  - NodeHub 0684 | JoinConfigV2RayNG
-  - NodeHub VLESS-172
-  - NodeHub VLESS-104_1
-  - NodeHub Tel
-  - NodeHub سرور 8
+  - NodeHub کانال ما
   - NodeHub سرور 10
-  - NodeHub 0019 | Join
-  - NodeHub Tel_1
-  - NodeHub VLESS-170
-  - NodeHub 0290 | JoinConfigV2RayNG
-  - NodeHub 🇺🇸 US | | 00D015
-  - NodeHub 0905 | Join
-  - NodeHub 🇺🇸 US | | 3D3EA3
-  - NodeHub 🇺🇸 US | | D39A6C
+  - NodeHub 0631 | Join
+  - NodeHub VLESS-104_1
+  - NodeHub VLESS-104_2
+  - NodeHub VLESS-172
+  - NodeHub VLESS-104_3
+  - NodeHub VLESS-8
+  - NodeHub VLESS-104_4
+  - NodeHub سرور 8
+  - NodeHub VLESS-172_1
+  - NodeHub VLESS-104_5
+  - NodeHub VLESS-104_6
+  - NodeHub VLESS-172_2
+  - NodeHub ᴛᴇʟᴇɢʀᴀᴍ
+  - NodeHub VLESS-104_7
   - NodeHub ConfigV2RayNG
+  - NodeHub VLESS-188
+  - NodeHub ᴛᴇʟᴇɢʀᴀᴍ_1
+  - NodeHub VLESS-104_8
+  - NodeHub VLESS-104_9
+  - NodeHub 🇺🇸 US | | 5A4804
+  - NodeHub Tel
+  - NodeHub 0516 | Join
+  - NodeHub VLESS-170
   - NodeHub VLESS-162
+  - NodeHub 🇨🇦 CA | | 213182
 - name: NodeHub - 🔮 故障转移
   type: fallback
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies: *id001
-- name: NodeHub - 🐌 低速节点
+- name: NodeHub - 🌍 CA
   type: select
   proxies:
   - NodeHub - 🚀 节点选择
-  - NodeHub VLESS-104
-  - NodeHub 0684 | JoinConfigV2RayNG
-  - NodeHub VLESS-172
-  - NodeHub VLESS-104_1
-  - NodeHub Tel
-  - NodeHub سرور 8
-  - NodeHub سرور 10
-  - NodeHub 0019 | Join
-  - NodeHub Tel_1
-  - NodeHub VLESS-170
-  - NodeHub 0290 | JoinConfigV2RayNG
-  - NodeHub 🇺🇸 US | | 00D015
-  - NodeHub 0905 | Join
-  - NodeHub 🇺🇸 US | | 3D3EA3
-  - NodeHub 🇺🇸 US | | D39A6C
-  - NodeHub ConfigV2RayNG
-  - NodeHub VLESS-162
+  - NodeHub 🇨🇦 CA | | 213182
+- name: NodeHub - 🌍 US
+  type: select
+  proxies:
+  - NodeHub - 🚀 节点选择
+  - NodeHub 🇺🇸 US | | 5A4804
 rules:
 - DOMAIN-SUFFIX,google.com,🚀 节点选择
 - DOMAIN-SUFFIX,googleapis.com,🚀 节点选择
