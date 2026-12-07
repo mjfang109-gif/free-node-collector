@@ -4,287 +4,125 @@
     "location": "未知",
     "ip": "172.111.38.72",
     "port": 19999,
-    "latency_ms": 25,
-    "speed_mbps": 66.09,
+    "latency_ms": 30,
+    "speed_mbps": 50.31,
     "name": "NodeHub SS-172"
-  },
-  {
-    "protocol": "vless",
-    "location": "未知",
-    "ip": "188.114.98.0",
-    "port": 443,
-    "latency_ms": 32,
-    "speed_mbps": 208.21,
-    "name": "NodeHub VLESS-188"
-  },
-  {
-    "protocol": "vless",
-    "location": "未知",
-    "ip": "104.19.173.68",
-    "port": 8080,
-    "latency_ms": 33,
-    "speed_mbps": 141.8,
-    "name": "NodeHub VLESS-104"
-  },
-  {
-    "protocol": "vless",
-    "location": "未知",
-    "ip": "104.20.0.89",
-    "port": 2053,
-    "latency_ms": 37,
-    "speed_mbps": 202.16,
-    "name": "NodeHub تو"
   },
   {
     "protocol": "ss",
     "location": "US",
     "ip": "185.230.230.18",
     "port": 19999,
-    "latency_ms": 44,
-    "speed_mbps": 334.01,
+    "latency_ms": 34,
+    "speed_mbps": 283.35,
     "name": "NodeHub 🇺🇸 US-185.230.230.18-0113"
   },
   {
-    "protocol": "vless",
-    "location": "未知",
-    "ip": "104.24.154.5",
-    "port": 8443,
-    "latency_ms": 71,
-    "speed_mbps": 69.34,
-    "name": "NodeHub VLESS-104"
-  },
-  {
-    "protocol": "vmess",
-    "location": "CA",
-    "ip": "188.114.96.3",
-    "port": 443,
-    "latency_ms": 81,
-    "speed_mbps": 0,
-    "name": "NodeHub 🇨🇦 CA | | 39BCBB"
-  },
-  {
     "protocol": "vmess",
     "location": "未知",
-    "ip": "172.64.229.21",
-    "port": 443,
-    "latency_ms": 83,
-    "speed_mbps": 0,
-    "name": "NodeHub 0631 | Join"
+    "ip": "67.220.95.3",
+    "port": 18000,
+    "latency_ms": 63,
+    "speed_mbps": 44.56,
+    "name": "NodeHub کانال ما"
   },
   {
     "protocol": "ss",
     "location": "未知",
-    "ip": "40.160.86.43",
-    "port": 8388,
-    "latency_ms": 182,
-    "speed_mbps": 38.04,
-    "name": "NodeHub SS-40"
-  },
-  {
-    "protocol": "ss",
-    "location": "未知",
-    "ip": "15.204.246.132",
-    "port": 7307,
-    "latency_ms": 201,
-    "speed_mbps": 3.55,
-    "name": "NodeHub SS-15"
-  },
-  {
-    "protocol": "ss",
-    "location": "未知",
-    "ip": "15.204.246.107",
-    "port": 8888,
-    "latency_ms": 207,
-    "speed_mbps": 5.34,
-    "name": "NodeHub SS-15"
-  },
-  {
-    "protocol": "vless",
-    "location": "未知",
-    "ip": "172.67.143.104",
-    "port": 443,
-    "latency_ms": 250,
-    "speed_mbps": 14.41,
-    "name": "NodeHub VLESS-172"
+    "ip": "38.107.226.140",
+    "port": 19999,
+    "latency_ms": 67,
+    "speed_mbps": 42.16,
+    "name": "NodeHub برای"
   },
   {
     "protocol": "vmess",
-    "location": "CA",
-    "ip": "188.114.97.6",
+    "location": "US",
+    "ip": "104.18.0.1",
     "port": 80,
-    "latency_ms": 257,
-    "speed_mbps": 9.81,
-    "name": "NodeHub 🇨🇦 CA | | 101470"
-  },
-  {
-    "protocol": "vmess",
-    "location": "CA",
-    "ip": "188.114.96.3",
-    "port": 8443,
-    "latency_ms": 262,
-    "speed_mbps": 0.552080078125,
-    "name": "NodeHub 🇨🇦 CA | | 213182"
-  },
-  {
-    "protocol": "vmess",
-    "location": "US",
-    "ip": "172.67.167.78",
-    "port": 8443,
-    "latency_ms": 313,
-    "speed_mbps": 0.45140625,
-    "name": "NodeHub 🇺🇸 US | | 5D7454"
-  },
-  {
-    "protocol": "vmess",
-    "location": "US",
-    "ip": "104.17.136.198",
-    "port": 443,
-    "latency_ms": 327,
-    "speed_mbps": 5.96,
-    "name": "NodeHub 🇺🇸 US | | 80A18F"
-  },
-  {
-    "protocol": "vmess",
-    "location": "US",
-    "ip": "172.67.152.183",
-    "port": 443,
-    "latency_ms": 334,
+    "latency_ms": 87,
     "speed_mbps": 0,
-    "name": "NodeHub 🇺🇸 US | | 193A27"
+    "name": "NodeHub 🇺🇸 US | | 585C7C"
   },
   {
     "protocol": "vmess",
-    "location": "US",
-    "ip": "104.17.0.1",
-    "port": 8443,
-    "latency_ms": 371,
-    "speed_mbps": 0.45546875,
-    "name": "NodeHub 🇺🇸 US | | C972B5"
-  },
-  {
-    "protocol": "vmess",
-    "location": "US",
-    "ip": "104.21.91.53",
-    "port": 8443,
-    "latency_ms": 404,
-    "speed_mbps": 0.713271484375,
-    "name": "NodeHub 🇺🇸 US | | 738F81"
+    "location": "未知",
+    "ip": "104.27.0.1",
+    "port": 443,
+    "latency_ms": 304,
+    "speed_mbps": 5.75,
+    "name": "NodeHub سرور 8"
   },
   {
     "protocol": "vless",
     "location": "未知",
-    "ip": "104.17.0.1",
-    "port": 2052,
-    "latency_ms": 424,
-    "speed_mbps": 10.58,
-    "name": "NodeHub VLESS-104"
-  },
-  {
-    "protocol": "vmess",
-    "location": "未知",
-    "ip": "104.16.0.1",
-    "port": 8443,
-    "latency_ms": 426,
-    "speed_mbps": 0.4724609375,
-    "name": "NodeHub RELAY-104.16.0.1-1766"
-  },
-  {
-    "protocol": "vmess",
-    "location": "未知",
-    "ip": "104.21.57.84",
-    "port": 8443,
-    "latency_ms": 438,
-    "speed_mbps": 0.484248046875,
-    "name": "NodeHub ConfigV2RayNG"
-  },
-  {
-    "protocol": "vmess",
-    "location": "未知",
-    "ip": "172.66.0.1",
-    "port": 443,
-    "latency_ms": 468,
-    "speed_mbps": 7.24,
-    "name": "NodeHub سرور 10"
-  },
-  {
-    "protocol": "vless",
-    "location": "未知",
-    "ip": "185.16.110.62",
-    "port": 443,
-    "latency_ms": 487,
-    "speed_mbps": 10.59,
-    "name": "NodeHub VLESS-185"
-  },
-  {
-    "protocol": "vmess",
-    "location": "未知",
-    "ip": "172.64.80.1",
-    "port": 8443,
-    "latency_ms": 535,
-    "speed_mbps": 0.478837890625,
-    "name": "NodeHub 0085 | JoinConfigV2RayNG"
+    "ip": "104.20.0.89",
+    "port": 2053,
+    "latency_ms": 358,
+    "speed_mbps": 132.33,
+    "name": "NodeHub تو"
   },
   {
     "protocol": "vless",
     "location": "未知",
     "ip": "172.67.68.157",
     "port": 8080,
-    "latency_ms": 540,
-    "speed_mbps": 0.7530859375,
+    "latency_ms": 389,
+    "speed_mbps": 0,
     "name": "NodeHub VLESS-172"
   },
   {
     "protocol": "vmess",
-    "location": "US",
-    "ip": "104.19.250.20",
-    "port": 8443,
-    "latency_ms": 561,
-    "speed_mbps": 0.455732421875,
-    "name": "NodeHub 🇺🇸 US | | 3D3EA3"
-  },
-  {
-    "protocol": "vmess",
     "location": "未知",
-    "ip": "141.193.213.20",
+    "ip": "141.193.213.21",
     "port": 8443,
-    "latency_ms": 568,
-    "speed_mbps": 0.866328125,
-    "name": "NodeHub RELAY-141.193.213.20-1746"
-  },
-  {
-    "protocol": "vmess",
-    "location": "未知",
-    "ip": "172.67.161.144",
-    "port": 8443,
-    "latency_ms": 596,
-    "speed_mbps": 0.636015625,
-    "name": "NodeHub 0516 | Join"
-  },
-  {
-    "protocol": "vmess",
-    "location": "未知",
-    "ip": "172.64.155.209",
-    "port": 8443,
-    "latency_ms": 609,
-    "speed_mbps": 0,
-    "name": "NodeHub ConfigV2RayNG"
+    "latency_ms": 415,
+    "speed_mbps": 1.29,
+    "name": "NodeHub Tel"
   },
   {
     "protocol": "vless",
     "location": "未知",
     "ip": "104.26.13.31",
     "port": 8080,
-    "latency_ms": 686,
-    "speed_mbps": 0.5432421875,
+    "latency_ms": 567,
+    "speed_mbps": 0,
     "name": "NodeHub VLESS-104"
+  },
+  {
+    "protocol": "vmess",
+    "location": "未知",
+    "ip": "141.193.213.20",
+    "port": 8443,
+    "latency_ms": 658,
+    "speed_mbps": 1.13,
+    "name": "NodeHub RELAY-141.193.213.20-1746"
+  },
+  {
+    "protocol": "vless",
+    "location": "未知",
+    "ip": "170.114.52.2",
+    "port": 443,
+    "latency_ms": 792,
+    "speed_mbps": 0.81814453125,
+    "name": "NodeHub VLESS-170"
+  },
+  {
+    "protocol": "vmess",
+    "location": "US",
+    "ip": "104.24.0.1",
+    "port": 443,
+    "latency_ms": 1491,
+    "speed_mbps": 0,
+    "name": "NodeHub 🇺🇸 US | | 4C5C9F"
   },
   {
     "protocol": "ss",
     "location": "未知",
-    "ip": "15.204.233.41",
-    "port": 8882,
-    "latency_ms": 718,
-    "speed_mbps": 3.17,
-    "name": "NodeHub 11."
+    "ip": "15.204.247.124",
+    "port": 2375,
+    "latency_ms": 1694,
+    "speed_mbps": 0.603369140625,
+    "name": "NodeHub SS-15"
   }
 ]
