@@ -20,86 +20,25 @@ dns:
   - https://1.1.1.1/dns-query
   - https://8.8.8.8/dns-query
 proxies:
-- name: NodeHub 🇺🇸 US-185.230.230.18-0113
+- name: NodeHub 🇺🇸 US-38.128.66.32-0154
   type: ss
-  server: 185.230.230.18
+  server: 38.128.66.32
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: NodeHub рҹҮӘрҹҮә
+- name: NodeHub SS-216
   type: ss
-  server: 45.86.51.18
+  server: 216.106.178.169
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: NodeHub вҒө
+- name: NodeHub SS-67
   type: ss
-  server: 172.111.38.72
+  server: 67.220.73.178
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: NodeHub کانال ما
-  type: vmess
-  server: 67.220.95.3
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-- name: NodeHub 🇺🇸 US | | 0FC585
-  type: vmess
-  server: 188.114.99.137
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: NodeHub سرور 10
-  type: vmess
-  server: 172.66.0.1
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: NodeHub سرور 8
-  type: vmess
-  server: 104.27.0.1
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: NodeHub 🇺🇸 US | | 4C5C9F
-  type: vmess
-  server: 104.24.0.1
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: NodeHub VLESS-104
+- name: NodeHub Channel
   type: vless
   server: 104.17.145.145
   port: 2083
@@ -112,68 +51,9 @@ proxies:
     path: /
     headers:
       Host: site.check-looks.space
-- name: NodeHub бҙӣбҙҮКҹбҙҮЙўКҖбҙҖбҙҚ
-  type: vless
-  server: 172.67.156.116
-  port: 2052
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  tls: false
-  network: ws
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
-- name: NodeHub VLESS-104_1
-  type: vless
-  server: 104.26.13.31
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  tls: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: NodeHub 🇺🇸 US | | 129EB6
+- name: NodeHub 🇺🇸 US24
   type: vmess
-  server: 104.21.7.133
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws?ed=2048
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: NodeHub VLESS-170
-  type: vless
-  server: 170.114.52.2
-  port: 443
-  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
-  tls: true
-  network: ws
-  sni: matrix.phonicsindia.mobi
-  servername: matrix.phonicsindia.mobi
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: NodeHub VLESS-104_2
-  type: vless
-  server: 104.24.197.20
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  tls: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: NodeHub RELAY-104.21.57.84-1768
-  type: vmess
-  server: 104.21.57.84
+  server: 172.64.147.239
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
@@ -184,9 +64,61 @@ proxies:
     path: /lMnsZUN4/
     headers:
       Host: v2ray1.dozapp.xyz
-- name: NodeHub VLESS-172
+- name: NodeHub 🇺🇸 US | | 619116
+  type: vmess
+  server: 104.18.37.116
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: NodeHub 🇺🇸 US | | 3D3EA3
+  type: vmess
+  server: 104.19.250.20
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: NodeHub 🇺🇸 US | | 212946
+  type: vmess
+  server: 104.17.77.77
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: NodeHub RELAY-104.16.0.1-1787
+  type: vmess
+  server: 104.16.0.1
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: NodeHub VLESS-104
   type: vless
-  server: 172.67.66.177
+  server: 104.18.30.133
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   tls: false
@@ -195,6 +127,32 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
+- name: NodeHub 🇺🇸 US | | C6BB00
+  type: vmess
+  server: 104.18.19.2
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: NodeHub 🇺🇸 US | | 253B12
+  type: vmess
+  server: 104.17.136.198
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /ws?ed=2048
+    headers:
+      Host: vmess.lbw666.dpdns.org
 - name: NodeHub برای اتصال دائمی جوین شو🪭 ID ⌲Express_freevpn 🪩
   type: vmess
   server: 141.193.213.20
@@ -208,20 +166,9 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: NodeHub VLESS-104_3
-  type: vless
-  server: 104.18.30.133
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  tls: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: NodeHub RELAY-172.64.80.1-1794
+- name: NodeHub RELAY-172.64.155.209-1793
   type: vmess
-  server: 172.64.80.1
+  server: 172.64.155.209
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
@@ -232,22 +179,48 @@ proxies:
     path: /lMnsZUN4/
     headers:
       Host: v2ray1.dozapp.xyz
-- name: NodeHub 🇺🇸 US | | C40235
+- name: NodeHub 🇨🇦 CA | | 5CD3EB
   type: vmess
-  server: 172.67.187.145
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  server: 162.159.140.245
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
   cipher: auto
-  tls: false
+  tls: true
   network: ws
   ws-opts:
-    path: /ws
+    path: /lMnsZUN4/
     headers:
-      Host: vmess.lbw666.dpdns.org
-- name: NodeHub VLESS-188
+      Host: v2ray1.dozapp.xyz
+- name: NodeHub VLESS-170
   type: vless
-  server: 188.114.96.6
+  server: 170.114.52.2
+  port: 443
+  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
+  tls: true
+  network: ws
+  sni: matrix.phonicsindia.mobi
+  servername: matrix.phonicsindia.mobi
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: NodeHub 🇺🇸 US | | C21795
+  type: vmess
+  server: 104.18.0.181
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: NodeHub VLESS-8
+  type: vless
+  server: 8.6.112.86
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   tls: false
@@ -256,6 +229,19 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
+- name: NodeHub 🇺🇸 US | | 8B1289
+  type: vmess
+  server: 172.64.229.21
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /ws?ed=2048
+    headers:
+      Host: vmess.lbw666.dpdns.org
 proxy-groups:
 - name: NodeHub - 🚀 节点选择
   type: select
@@ -263,84 +249,73 @@ proxy-groups:
   - NodeHub - ♻️ 自动选择
   - NodeHub - 🔮 故障转移
   - DIRECT
-  - NodeHub 🇺🇸 US-185.230.230.18-0113
-  - NodeHub рҹҮӘрҹҮә
-  - NodeHub вҒө
-  - NodeHub کانال ما
-  - NodeHub 🇺🇸 US | | 0FC585
-  - NodeHub سرور 10
-  - NodeHub سرور 8
-  - NodeHub 🇺🇸 US | | 4C5C9F
+  - NodeHub 🇺🇸 US-38.128.66.32-0154
+  - NodeHub SS-216
+  - NodeHub SS-67
+  - NodeHub Channel
+  - NodeHub 🇺🇸 US24
+  - NodeHub 🇺🇸 US | | 619116
+  - NodeHub 🇺🇸 US | | 3D3EA3
+  - NodeHub 🇺🇸 US | | 212946
+  - NodeHub RELAY-104.16.0.1-1787
   - NodeHub VLESS-104
-  - NodeHub бҙӣбҙҮКҹбҙҮЙўКҖбҙҖбҙҚ
-  - NodeHub VLESS-104_1
-  - NodeHub 🇺🇸 US | | 129EB6
-  - NodeHub VLESS-170
-  - NodeHub VLESS-104_2
-  - NodeHub RELAY-104.21.57.84-1768
-  - NodeHub VLESS-172
+  - NodeHub 🇺🇸 US | | C6BB00
+  - NodeHub 🇺🇸 US | | 253B12
   - NodeHub برای اتصال دائمی جوین شو🪭 ID ⌲Express_freevpn 🪩
-  - NodeHub VLESS-104_3
-  - NodeHub RELAY-172.64.80.1-1794
-  - NodeHub 🇺🇸 US | | C40235
-  - NodeHub VLESS-188
+  - NodeHub RELAY-172.64.155.209-1793
+  - NodeHub 🇨🇦 CA | | 5CD3EB
+  - NodeHub VLESS-170
+  - NodeHub 🇺🇸 US | | C21795
+  - NodeHub VLESS-8
+  - NodeHub 🇺🇸 US | | 8B1289
 - name: NodeHub - ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies: &id001
-  - NodeHub 🇺🇸 US-185.230.230.18-0113
-  - NodeHub рҹҮӘрҹҮә
-  - NodeHub вҒө
-  - NodeHub کانال ما
-  - NodeHub 🇺🇸 US | | 0FC585
-  - NodeHub سرور 10
-  - NodeHub سرور 8
-  - NodeHub 🇺🇸 US | | 4C5C9F
+  - NodeHub 🇺🇸 US-38.128.66.32-0154
+  - NodeHub SS-216
+  - NodeHub SS-67
+  - NodeHub Channel
+  - NodeHub 🇺🇸 US24
+  - NodeHub 🇺🇸 US | | 619116
+  - NodeHub 🇺🇸 US | | 3D3EA3
+  - NodeHub 🇺🇸 US | | 212946
+  - NodeHub RELAY-104.16.0.1-1787
   - NodeHub VLESS-104
-  - NodeHub бҙӣбҙҮКҹбҙҮЙўКҖбҙҖбҙҚ
-  - NodeHub VLESS-104_1
-  - NodeHub 🇺🇸 US | | 129EB6
-  - NodeHub VLESS-170
-  - NodeHub VLESS-104_2
-  - NodeHub RELAY-104.21.57.84-1768
-  - NodeHub VLESS-172
+  - NodeHub 🇺🇸 US | | C6BB00
+  - NodeHub 🇺🇸 US | | 253B12
   - NodeHub برای اتصال دائمی جوین شو🪭 ID ⌲Express_freevpn 🪩
-  - NodeHub VLESS-104_3
-  - NodeHub RELAY-172.64.80.1-1794
-  - NodeHub 🇺🇸 US | | C40235
-  - NodeHub VLESS-188
+  - NodeHub RELAY-172.64.155.209-1793
+  - NodeHub 🇨🇦 CA | | 5CD3EB
+  - NodeHub VLESS-170
+  - NodeHub 🇺🇸 US | | C21795
+  - NodeHub VLESS-8
+  - NodeHub 🇺🇸 US | | 8B1289
 - name: NodeHub - 🔮 故障转移
   type: fallback
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies: *id001
-- name: NodeHub - 🐌 低速节点
+- name: NodeHub - 🌍 CA
   type: select
   proxies:
   - NodeHub - 🚀 节点选择
-  - NodeHub 🇺🇸 US-185.230.230.18-0113
-  - NodeHub рҹҮӘрҹҮә
-  - NodeHub вҒө
-  - NodeHub کانال ما
-  - NodeHub 🇺🇸 US | | 0FC585
-  - NodeHub سرور 10
-  - NodeHub سرور 8
-  - NodeHub 🇺🇸 US | | 4C5C9F
-  - NodeHub VLESS-104
-  - NodeHub бҙӣбҙҮКҹбҙҮЙўКҖбҙҖбҙҚ
-  - NodeHub VLESS-104_1
-  - NodeHub 🇺🇸 US | | 129EB6
-  - NodeHub VLESS-170
-  - NodeHub VLESS-104_2
-  - NodeHub RELAY-104.21.57.84-1768
-  - NodeHub VLESS-172
-  - NodeHub برای اتصال دائمی جوین شو🪭 ID ⌲Express_freevpn 🪩
-  - NodeHub VLESS-104_3
-  - NodeHub RELAY-172.64.80.1-1794
-  - NodeHub 🇺🇸 US | | C40235
-  - NodeHub VLESS-188
+  - NodeHub 🇨🇦 CA | | 5CD3EB
+- name: NodeHub - 🌍 US
+  type: select
+  proxies:
+  - NodeHub - 🚀 节点选择
+  - NodeHub 🇺🇸 US-38.128.66.32-0154
+  - NodeHub 🇺🇸 US24
+  - NodeHub 🇺🇸 US | | 619116
+  - NodeHub 🇺🇸 US | | 3D3EA3
+  - NodeHub 🇺🇸 US | | 212946
+  - NodeHub 🇺🇸 US | | C6BB00
+  - NodeHub 🇺🇸 US | | 253B12
+  - NodeHub 🇺🇸 US | | C21795
+  - NodeHub 🇺🇸 US | | 8B1289
 rules:
 - DOMAIN-SUFFIX,google.com,🚀 节点选择
 - DOMAIN-SUFFIX,googleapis.com,🚀 节点选择
