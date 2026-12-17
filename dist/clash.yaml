@@ -20,97 +20,153 @@ dns:
   - https://1.1.1.1/dns-query
   - https://8.8.8.8/dns-query
 proxies:
+- name: NodeHub 🇺🇸 US-38.128.66.32-0222
+  type: ss
+  server: 38.128.66.32
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NodeHub SS-67
+  type: ss
+  server: 67.220.73.178
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: NodeHub 🇺🇸 USA
   type: ss
-  server: 172.111.38.69
+  server: 216.106.178.224
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: NodeHub 🇺🇸 USA_1
+- name: NodeHub SS-216
   type: ss
-  server: 23.154.136.86
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: NodeHub 🇺🇸 US-38.107.226.88-0247
-  type: ss
-  server: 38.107.226.88
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 'NodeHub Channel :'
-  type: ss
-  server: 38.107.226.140
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: NodeHub 🇺🇸 US-185.230.230.18-0124
-  type: ss
-  server: 185.230.230.18
+  server: 216.106.178.169
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: NodeHub 🇺🇸 [] ss-US-1625...
   type: ss
-  server: 23.154.136.130
+  server: 162.251.61.239
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: NodeHub 🇺🇸 US
+- name: NodeHub 🇺🇸 USA_1
   type: ss
-  server: 38.107.226.107
+  server: 162.251.60.16
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: NodeHub 🇺🇸 US_1
+- name: NodeHub 🇺🇸 USA_2
   type: ss
-  server: 172.111.38.143
+  server: 67.220.73.211
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: NodeHub SS-172
+- name: NodeHub SS-216_1
   type: ss
-  server: 172.111.38.72
+  server: 216.106.178.230
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: NodeHub MTMVPN-3023
+- name: NodeHub SS-216_2
+  type: ss
+  server: 216.106.178.221
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NodeHub 🇺🇸 US-162.251.61.109-0255
+  type: ss
+  server: 162.251.61.109
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NodeHub 🇺🇸 US-38.128.66.47-0614
+  type: ss
+  server: 38.128.66.47
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NodeHub SS-162
+  type: ss
+  server: 162.251.60.26
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NodeHub SS-216_3
+  type: ss
+  server: 216.152.155.204
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NodeHub 🇺🇸 US-162.251.60.45-0282
+  type: ss
+  server: 162.251.60.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NodeHub 🇺🇸 US-38.128.66.211-0254
+  type: ss
+  server: 38.128.66.211
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NodeHub SS-67_1
+  type: ss
+  server: 67.220.73.247
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: DGjtV63aPW3E
+- name: NodeHub 🇺🇸 USA_3
+  type: ss
+  server: 38.128.66.160
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NodeHub SS-38
+  type: ss
+  server: 38.64.138.25
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NodeHub MTMVPN-16
   type: vless
-  server: 104.19.222.91
-  port: 2096
-  uuid: b1092c37-4b88-4659-a8a1-9fe996f0f304
+  server: 104.17.3.81
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   tls: true
   network: ws
-  sni: c1.arvnovin.cv
-  servername: c1.arvnovin.cv
-  ws-opts:
-    path: /assets/v2/sync
-    headers:
-      Host: c1.arvnovin.cv
-- name: NodeHub 🇺🇸 US | | 0647A8
-  type: vmess
-  server: 104.25.0.1
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: NodeHub VLESS-104
-  type: vless
-  server: 104.24.197.20
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  tls: false
-  network: ws
+  sni: site.check-looks.space
+  servername: site.check-looks.space
   ws-opts:
     path: /
     headers:
-      Host: free.nadun.store
+      Host: site.check-looks.space
+- name: NodeHub 🇺🇸 US | | F25C32
+  type: vmess
+  server: 104.17.147.222
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: ws
+  ws-opts:
+    path: /ws?ed=2048
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: NodeHub VLESS-45
+  type: vless
+  server: 45.131.4.255
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  tls: true
+  network: ws
+  sni: site.check-looks.space
+  servername: site.check-looks.space
+  ws-opts:
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    headers:
+      Host: site.check-looks.space
 - name: NodeHub 🇺🇸 US | | 8B1289
   type: vmess
   server: 172.64.229.21
@@ -124,6 +180,71 @@ proxies:
     path: /ws?ed=2048
     headers:
       Host: vmess.lbw666.dpdns.org
+- name: NodeHub Tel
+  type: vless
+  server: 104.16.117.43
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  tls: true
+  network: ws
+  sni: site.check-looks.space
+  servername: site.check-looks.space
+  ws-opts:
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    headers:
+      Host: site.check-looks.space
+- name: NodeHub VLESS-185
+  type: vless
+  server: 185.16.110.62
+  port: 443
+  uuid: b538377e-c372-414d-bd02-becfed21852f
+  tls: true
+  network: ws
+  sni: shazam.wbciran.com
+  servername: shazam.wbciran.com
+  ws-opts:
+    path: /usiHjIz
+    headers:
+      Host: shazam.wbciran.com
+- name: NodeHub 🇺🇸 US | | 4DAF77
+  type: vmess
+  server: 104.16.0.1
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: NodeHub 🇺🇸 US | | B4617E
+  type: vmess
+  server: 104.17.136.198
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: NodeHub MTMVPN-29
+  type: vless
+  server: 104.17.139.193
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  tls: true
+  network: ws
+  sni: site.check-looks.space
+  servername: site.check-looks.space
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
 proxy-groups:
 - name: NodeHub - 🚀 节点选择
   type: select
@@ -131,38 +252,66 @@ proxy-groups:
   - NodeHub - ♻️ 自动选择
   - NodeHub - 🔮 故障转移
   - DIRECT
+  - NodeHub 🇺🇸 US-38.128.66.32-0222
+  - NodeHub SS-67
   - NodeHub 🇺🇸 USA
-  - NodeHub 🇺🇸 USA_1
-  - NodeHub 🇺🇸 US-38.107.226.88-0247
-  - 'NodeHub Channel :'
-  - NodeHub 🇺🇸 US-185.230.230.18-0124
+  - NodeHub SS-216
   - NodeHub 🇺🇸 [] ss-US-1625...
-  - NodeHub 🇺🇸 US
-  - NodeHub 🇺🇸 US_1
-  - NodeHub SS-172
-  - NodeHub MTMVPN-3023
-  - NodeHub 🇺🇸 US | | 0647A8
-  - NodeHub VLESS-104
+  - NodeHub 🇺🇸 USA_1
+  - NodeHub 🇺🇸 USA_2
+  - NodeHub SS-216_1
+  - NodeHub SS-216_2
+  - NodeHub 🇺🇸 US-162.251.61.109-0255
+  - NodeHub 🇺🇸 US-38.128.66.47-0614
+  - NodeHub SS-162
+  - NodeHub SS-216_3
+  - NodeHub 🇺🇸 US-162.251.60.45-0282
+  - NodeHub 🇺🇸 US-38.128.66.211-0254
+  - NodeHub SS-67_1
+  - NodeHub 🇺🇸 USA_3
+  - NodeHub SS-38
+  - NodeHub MTMVPN-16
+  - NodeHub 🇺🇸 US | | F25C32
+  - NodeHub VLESS-45
   - NodeHub 🇺🇸 US | | 8B1289
+  - NodeHub Tel
+  - NodeHub VLESS-185
+  - NodeHub 🇺🇸 US | | 4DAF77
+  - NodeHub 🇺🇸 US | | B4617E
+  - NodeHub MTMVPN-29
 - name: NodeHub - ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies: &id001
+  - NodeHub 🇺🇸 US-38.128.66.32-0222
+  - NodeHub SS-67
   - NodeHub 🇺🇸 USA
-  - NodeHub 🇺🇸 USA_1
-  - NodeHub 🇺🇸 US-38.107.226.88-0247
-  - 'NodeHub Channel :'
-  - NodeHub 🇺🇸 US-185.230.230.18-0124
+  - NodeHub SS-216
   - NodeHub 🇺🇸 [] ss-US-1625...
-  - NodeHub 🇺🇸 US
-  - NodeHub 🇺🇸 US_1
-  - NodeHub SS-172
-  - NodeHub MTMVPN-3023
-  - NodeHub 🇺🇸 US | | 0647A8
-  - NodeHub VLESS-104
+  - NodeHub 🇺🇸 USA_1
+  - NodeHub 🇺🇸 USA_2
+  - NodeHub SS-216_1
+  - NodeHub SS-216_2
+  - NodeHub 🇺🇸 US-162.251.61.109-0255
+  - NodeHub 🇺🇸 US-38.128.66.47-0614
+  - NodeHub SS-162
+  - NodeHub SS-216_3
+  - NodeHub 🇺🇸 US-162.251.60.45-0282
+  - NodeHub 🇺🇸 US-38.128.66.211-0254
+  - NodeHub SS-67_1
+  - NodeHub 🇺🇸 USA_3
+  - NodeHub SS-38
+  - NodeHub MTMVPN-16
+  - NodeHub 🇺🇸 US | | F25C32
+  - NodeHub VLESS-45
   - NodeHub 🇺🇸 US | | 8B1289
+  - NodeHub Tel
+  - NodeHub VLESS-185
+  - NodeHub 🇺🇸 US | | 4DAF77
+  - NodeHub 🇺🇸 US | | B4617E
+  - NodeHub MTMVPN-29
 - name: NodeHub - 🔮 故障转移
   type: fallback
   url: http://www.gstatic.com/generate_204
@@ -172,19 +321,33 @@ proxy-groups:
   type: select
   proxies:
   - NodeHub - 🚀 节点选择
+  - NodeHub 🇺🇸 US-38.128.66.32-0222
+  - NodeHub SS-67
   - NodeHub 🇺🇸 USA
-  - NodeHub 🇺🇸 USA_1
-  - NodeHub 🇺🇸 US-38.107.226.88-0247
-  - 'NodeHub Channel :'
-  - NodeHub 🇺🇸 US-185.230.230.18-0124
+  - NodeHub SS-216
   - NodeHub 🇺🇸 [] ss-US-1625...
-  - NodeHub 🇺🇸 US
-  - NodeHub 🇺🇸 US_1
-  - NodeHub SS-172
-  - NodeHub MTMVPN-3023
-  - NodeHub 🇺🇸 US | | 0647A8
-  - NodeHub VLESS-104
+  - NodeHub 🇺🇸 USA_1
+  - NodeHub 🇺🇸 USA_2
+  - NodeHub SS-216_1
+  - NodeHub SS-216_2
+  - NodeHub 🇺🇸 US-162.251.61.109-0255
+  - NodeHub 🇺🇸 US-38.128.66.47-0614
+  - NodeHub SS-162
+  - NodeHub SS-216_3
+  - NodeHub 🇺🇸 US-162.251.60.45-0282
+  - NodeHub 🇺🇸 US-38.128.66.211-0254
+  - NodeHub SS-67_1
+  - NodeHub 🇺🇸 USA_3
+  - NodeHub SS-38
+  - NodeHub MTMVPN-16
+  - NodeHub 🇺🇸 US | | F25C32
+  - NodeHub VLESS-45
   - NodeHub 🇺🇸 US | | 8B1289
+  - NodeHub Tel
+  - NodeHub VLESS-185
+  - NodeHub 🇺🇸 US | | 4DAF77
+  - NodeHub 🇺🇸 US | | B4617E
+  - NodeHub MTMVPN-29
 rules:
 - DOMAIN-SUFFIX,google.com,🚀 节点选择
 - DOMAIN-SUFFIX,googleapis.com,🚀 节点选择
