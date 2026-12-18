@@ -20,35 +20,26 @@ dns:
   - https://1.1.1.1/dns-query
   - https://8.8.8.8/dns-query
 proxies:
-- name: NodeHub 🇺🇸 US-137.184.89.151-0146
+- name: NodeHub 🇺🇸 US-15.204.106.165-0311
   type: ss
-  server: 137.184.89.151
+  server: 15.204.106.165
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 'NodeHub Join+:'
+- name: NodeHub 🇺🇸 US | | F7EAED
   type: vmess
-  server: 169.197.142.22
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 104.21.0.1
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
   tls: false
-  network: tcp
-- name: NodeHub вҡЎ11
-  type: ss
-  server: 47.77.202.107
-  port: 443
-  cipher: aes-256-cfb
-  password: amazonskr05
-- name: NodeHub TROJAN-107
-  type: trojan
-  server: 107.174.218.92
-  port: 8443
-  password: dHv013vydkcElOjBP24jhj
-  sni: 107.174.218.92
-  skip-cert-verify: false
-- name: NodeHub 🇺🇸 US | | 8DE6BE
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: NodeHub 🇺🇸 US | | 504900
   type: vmess
   server: 104.27.0.1
   port: 443
@@ -61,35 +52,61 @@ proxies:
     path: /ws
     headers:
       Host: vmess.lbw666.dpdns.org
-- name: NodeHub 🇺🇸 US | | B14D23
-  type: vmess
-  server: 104.18.32.47
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
+- name: NodeHub []
+  type: vless
+  server: 172.67.159.162
+  port: 443
+  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
   tls: true
   network: ws
+  sni: abibas.nl.eu.org
+  servername: abibas.nl.eu.org
   ws-opts:
-    path: /lMnsZUN4/
+    path: /l33tLhx0SFASG4l9FERJ1g
     headers:
-      Host: v2ray1.dozapp.xyz
-- name: NodeHub 🇺🇸 US | | 5EDFB1
-  type: vmess
-  server: 172.64.147.239
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
+      Host: abibas.nl.eu.org
+- name: NodeHub VLESS-104
+  type: vless
+  server: 104.17.157.48
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   tls: true
   network: ws
+  sni: site.check-looks.space
+  servername: site.check-looks.space
   ws-opts:
-    path: /lMnsZUN4/
+    path: /?------------
     headers:
-      Host: v2ray1.dozapp.xyz
-- name: NodeHub 🇺🇸 US | | 68D797
+      Host: site.check-looks.space
+- name: NodeHub MTMVPN-16
+  type: vless
+  server: 104.17.3.81
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  tls: true
+  network: ws
+  sni: site.check-looks.space
+  servername: site.check-looks.space
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: NodeHub VLESS-104_1
+  type: vless
+  server: 104.17.138.33
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  tls: true
+  network: ws
+  sni: site.check-looks.space
+  servername: site.check-looks.space
+  ws-opts:
+    path: /?--------?ed=512
+    headers:
+      Host: site.check-looks.space
+- name: NodeHub 🇺🇸 US | | 0503CA
   type: vmess
-  server: 172.66.0.1
+  server: 104.16.0.1
   port: 443
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
@@ -97,33 +114,9 @@ proxies:
   tls: true
   network: ws
   ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: NodeHub 🇺🇸 US | | F25C32
-  type: vmess
-  server: 104.17.147.222
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  ws-opts:
     path: /ws?ed=2048
     headers:
       Host: vmess.lbw666.dpdns.org
-- name: NodeHub VLESS-104
-  type: vless
-  server: 104.16.6.70
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  tls: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
 - name: NodeHub VLESS-172
   type: vless
   server: 172.67.118.45
@@ -137,9 +130,9 @@ proxies:
     path: /rain1226
     headers:
       Host: eu02.123450908.xyz
-- name: NodeHub 🇺🇸 US | | 1DFB48
+- name: NodeHub 🇺🇸 US | | BA3D8F
   type: vmess
-  server: 104.21.91.53
+  server: 104.27.0.1
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
@@ -150,35 +143,22 @@ proxies:
     path: /lMnsZUN4/
     headers:
       Host: v2ray1.dozapp.xyz
-- name: NodeHub 🇺🇸 [OpenRay] US-389
+- name: NodeHub 🇺🇸 US | | E8D081
   type: vmess
-  server: 199.181.197.1
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  server: 172.66.203.67
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
   tls: true
   network: ws
   ws-opts:
-    path: /lMnsZUN4/
+    path: /ws
     headers:
-      Host: v2ray1.dozapp.xyz
-- name: NodeHub 🇺🇸 US | | C972B5
+      Host: vmess.lbw666.dpdns.org
+- name: NodeHub 🇺🇸 US | | 8B8136
   type: vmess
   server: 104.17.0.1
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: NodeHub VMESS-104
-  type: vmess
-  server: 104.16.0.1
   port: 80
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
@@ -186,22 +166,9 @@ proxies:
   tls: false
   network: ws
   ws-opts:
-    path: /ws
+    path: /ws?ed=2048
     headers:
       Host: vmess.lbw666.dpdns.org
-- name: NodeHub VLESS-104_1
-  type: vless
-  server: 104.17.139.193
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  tls: true
-  network: ws
-  sni: site.check-looks.space
-  servername: site.check-looks.space
-  ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
-    headers:
-      Host: site.check-looks.space
 proxy-groups:
 - name: NodeHub - 🚀 节点选择
   type: select
@@ -209,67 +176,57 @@ proxy-groups:
   - NodeHub - ♻️ 自动选择
   - NodeHub - 🔮 故障转移
   - DIRECT
-  - NodeHub 🇺🇸 US-137.184.89.151-0146
-  - 'NodeHub Join+:'
-  - NodeHub вҡЎ11
-  - NodeHub TROJAN-107
-  - NodeHub 🇺🇸 US | | 8DE6BE
-  - NodeHub 🇺🇸 US | | B14D23
-  - NodeHub 🇺🇸 US | | 5EDFB1
-  - NodeHub 🇺🇸 US | | 68D797
-  - NodeHub 🇺🇸 US | | F25C32
+  - NodeHub 🇺🇸 US-15.204.106.165-0311
+  - NodeHub 🇺🇸 US | | F7EAED
+  - NodeHub 🇺🇸 US | | 504900
+  - NodeHub []
   - NodeHub VLESS-104
-  - NodeHub VLESS-172
-  - NodeHub 🇺🇸 US | | 1DFB48
-  - NodeHub 🇺🇸 [OpenRay] US-389
-  - NodeHub 🇺🇸 US | | C972B5
-  - NodeHub VMESS-104
+  - NodeHub MTMVPN-16
   - NodeHub VLESS-104_1
+  - NodeHub 🇺🇸 US | | 0503CA
+  - NodeHub VLESS-172
+  - NodeHub 🇺🇸 US | | BA3D8F
+  - NodeHub 🇺🇸 US | | E8D081
+  - NodeHub 🇺🇸 US | | 8B8136
 - name: NodeHub - ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies: &id001
-  - NodeHub 🇺🇸 US-137.184.89.151-0146
-  - 'NodeHub Join+:'
-  - NodeHub вҡЎ11
-  - NodeHub TROJAN-107
-  - NodeHub 🇺🇸 US | | 8DE6BE
-  - NodeHub 🇺🇸 US | | B14D23
-  - NodeHub 🇺🇸 US | | 5EDFB1
-  - NodeHub 🇺🇸 US | | 68D797
-  - NodeHub 🇺🇸 US | | F25C32
+  - NodeHub 🇺🇸 US-15.204.106.165-0311
+  - NodeHub 🇺🇸 US | | F7EAED
+  - NodeHub 🇺🇸 US | | 504900
+  - NodeHub []
   - NodeHub VLESS-104
-  - NodeHub VLESS-172
-  - NodeHub 🇺🇸 US | | 1DFB48
-  - NodeHub 🇺🇸 [OpenRay] US-389
-  - NodeHub 🇺🇸 US | | C972B5
-  - NodeHub VMESS-104
+  - NodeHub MTMVPN-16
   - NodeHub VLESS-104_1
+  - NodeHub 🇺🇸 US | | 0503CA
+  - NodeHub VLESS-172
+  - NodeHub 🇺🇸 US | | BA3D8F
+  - NodeHub 🇺🇸 US | | E8D081
+  - NodeHub 🇺🇸 US | | 8B8136
 - name: NodeHub - 🔮 故障转移
   type: fallback
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies: *id001
-- name: NodeHub - 🌍 TR
+- name: NodeHub - 🐌 低速节点
   type: select
   proxies:
   - NodeHub - 🚀 节点选择
-  - NodeHub TROJAN-107
-- name: NodeHub - 🌍 US
-  type: select
-  proxies:
-  - NodeHub - 🚀 节点选择
-  - NodeHub 🇺🇸 US-137.184.89.151-0146
-  - NodeHub 🇺🇸 US | | 8DE6BE
-  - NodeHub 🇺🇸 US | | B14D23
-  - NodeHub 🇺🇸 US | | 5EDFB1
-  - NodeHub 🇺🇸 US | | 68D797
-  - NodeHub 🇺🇸 US | | F25C32
-  - NodeHub 🇺🇸 US | | 1DFB48
-  - NodeHub 🇺🇸 [OpenRay] US-389
-  - NodeHub 🇺🇸 US | | C972B5
+  - NodeHub 🇺🇸 US-15.204.106.165-0311
+  - NodeHub 🇺🇸 US | | F7EAED
+  - NodeHub 🇺🇸 US | | 504900
+  - NodeHub []
+  - NodeHub VLESS-104
+  - NodeHub MTMVPN-16
+  - NodeHub VLESS-104_1
+  - NodeHub 🇺🇸 US | | 0503CA
+  - NodeHub VLESS-172
+  - NodeHub 🇺🇸 US | | BA3D8F
+  - NodeHub 🇺🇸 US | | E8D081
+  - NodeHub 🇺🇸 US | | 8B8136
 rules:
 - DOMAIN-SUFFIX,google.com,🚀 节点选择
 - DOMAIN-SUFFIX,googleapis.com,🚀 节点选择
