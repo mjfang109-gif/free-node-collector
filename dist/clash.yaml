@@ -20,19 +20,78 @@ dns:
   - https://1.1.1.1/dns-query
   - https://8.8.8.8/dns-query
 proxies:
-- name: NodeHub VLESS-172
-  type: vless
-  server: 172.67.118.45
-  port: 2052
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  tls: false
-  network: ws
-  sni: 104.21.63.142
-  servername: 104.21.63.142
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
+- name: NodeHub 🇺🇸 US-45.86.51.18-0144
+  type: ss
+  server: 45.86.51.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NodeHub SS-66
+  type: ss
+  server: 66.163.122.95
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NodeHub SS-23
+  type: ss
+  server: 23.154.136.130
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NodeHub SS-172
+  type: ss
+  server: 172.111.38.161
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NodeHub SS-142
+  type: ss
+  server: 142.202.49.107
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NodeHub 🇺🇸 US-172.111.38.69-0320
+  type: ss
+  server: 172.111.38.69
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NodeHub SS-135
+  type: ss
+  server: 135.148.42.13
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+- name: NodeHub SS-23_1
+  type: ss
+  server: 23.154.136.233
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NodeHub SS-172_1
+  type: ss
+  server: 172.111.38.114
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NodeHub SS-172_2
+  type: ss
+  server: 172.111.38.94
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NodeHub SS-172_3
+  type: ss
+  server: 172.111.38.112
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NodeHub 🇺🇸 US-23.154.136.86-0295
+  type: ss
+  server: 23.154.136.86
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: NodeHub VLESS-188
   type: vless
   server: 188.114.97.6
@@ -46,22 +105,22 @@ proxies:
     path: /
     headers:
       Host: site.check-looks.space
-- name: 'NodeHub اگه میخوای قطع نشی جوین شو :'
-  type: vmess
-  server: 104.27.0.1
+- name: NodeHub VLESS-185
+  type: vless
+  server: 185.16.110.62
   port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
+  uuid: b538377e-c372-414d-bd02-becfed21852f
   tls: true
   network: ws
+  sni: shazam.wbciran.com
+  servername: shazam.wbciran.com
   ws-opts:
-    path: /ws
+    path: /usiHjIz
     headers:
-      Host: vmess.lbw666.dpdns.org
-- name: NodeHub 🇺🇸 US | | C65974
+      Host: shazam.wbciran.com
+- name: NodeHub 🇺🇸 US | | 3D3EA3
   type: vmess
-  server: 172.64.80.1
+  server: 104.19.250.20
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
@@ -72,9 +131,9 @@ proxies:
     path: /lMnsZUN4/
     headers:
       Host: v2ray1.dozapp.xyz
-- name: NodeHub VMESS-162
+- name: NodeHub 🇺🇸 US | | D41B14
   type: vmess
-  server: 162.159.140.245
+  server: 104.21.0.1
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
@@ -92,22 +151,44 @@ proxy-groups:
   - NodeHub - ♻️ 自动选择
   - NodeHub - 🔮 故障转移
   - DIRECT
-  - NodeHub VLESS-172
+  - NodeHub 🇺🇸 US-45.86.51.18-0144
+  - NodeHub SS-66
+  - NodeHub SS-23
+  - NodeHub SS-172
+  - NodeHub SS-142
+  - NodeHub 🇺🇸 US-172.111.38.69-0320
+  - NodeHub SS-135
+  - NodeHub SS-23_1
+  - NodeHub SS-172_1
+  - NodeHub SS-172_2
+  - NodeHub SS-172_3
+  - NodeHub 🇺🇸 US-23.154.136.86-0295
   - NodeHub VLESS-188
-  - 'NodeHub اگه میخوای قطع نشی جوین شو :'
-  - NodeHub 🇺🇸 US | | C65974
-  - NodeHub VMESS-162
+  - NodeHub VLESS-185
+  - NodeHub 🇺🇸 US | | 3D3EA3
+  - NodeHub 🇺🇸 US | | D41B14
 - name: NodeHub - ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies: &id001
-  - NodeHub VLESS-172
+  - NodeHub 🇺🇸 US-45.86.51.18-0144
+  - NodeHub SS-66
+  - NodeHub SS-23
+  - NodeHub SS-172
+  - NodeHub SS-142
+  - NodeHub 🇺🇸 US-172.111.38.69-0320
+  - NodeHub SS-135
+  - NodeHub SS-23_1
+  - NodeHub SS-172_1
+  - NodeHub SS-172_2
+  - NodeHub SS-172_3
+  - NodeHub 🇺🇸 US-23.154.136.86-0295
   - NodeHub VLESS-188
-  - 'NodeHub اگه میخوای قطع نشی جوین شو :'
-  - NodeHub 🇺🇸 US | | C65974
-  - NodeHub VMESS-162
+  - NodeHub VLESS-185
+  - NodeHub 🇺🇸 US | | 3D3EA3
+  - NodeHub 🇺🇸 US | | D41B14
 - name: NodeHub - 🔮 故障转移
   type: fallback
   url: http://www.gstatic.com/generate_204
@@ -117,11 +198,22 @@ proxy-groups:
   type: select
   proxies:
   - NodeHub - 🚀 节点选择
-  - NodeHub VLESS-172
+  - NodeHub 🇺🇸 US-45.86.51.18-0144
+  - NodeHub SS-66
+  - NodeHub SS-23
+  - NodeHub SS-172
+  - NodeHub SS-142
+  - NodeHub 🇺🇸 US-172.111.38.69-0320
+  - NodeHub SS-135
+  - NodeHub SS-23_1
+  - NodeHub SS-172_1
+  - NodeHub SS-172_2
+  - NodeHub SS-172_3
+  - NodeHub 🇺🇸 US-23.154.136.86-0295
   - NodeHub VLESS-188
-  - 'NodeHub اگه میخوای قطع نشی جوین شو :'
-  - NodeHub 🇺🇸 US | | C65974
-  - NodeHub VMESS-162
+  - NodeHub VLESS-185
+  - NodeHub 🇺🇸 US | | 3D3EA3
+  - NodeHub 🇺🇸 US | | D41B14
 rules:
 - DOMAIN-SUFFIX,google.com,🚀 节点选择
 - DOMAIN-SUFFIX,googleapis.com,🚀 节点选择
