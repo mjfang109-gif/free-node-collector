@@ -20,33 +20,146 @@ dns:
   - https://1.1.1.1/dns-query
   - https://8.8.8.8/dns-query
 proxies:
-- name: NodeHub SS-15
+- name: NodeHub SS-23
   type: ss
-  server: 15.204.106.165
+  server: 23.154.136.104
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: NodeHub تو
+- name: NodeHub SS-67
   type: ss
-  server: 15.204.109.149
+  server: 67.220.95.169
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: NodeHub تو_1
+- name: NodeHub SS-23_1
   type: ss
-  server: 15.204.106.185
+  server: 23.154.136.130
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: NodeHub تو_2
+- name: NodeHub SS-172
   type: ss
-  server: 38.143.66.204
+  server: 172.111.38.94
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: NodeHub 🇺🇸 US | | F7EAED
+- name: NodeHub SS-142
+  type: ss
+  server: 142.202.49.108
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NodeHub SS-66
+  type: ss
+  server: 66.163.122.94
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NodeHub SS-67_1
+  type: ss
+  server: 67.220.95.227
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NodeHub SS-216
+  type: ss
+  server: 216.106.176.197
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NodeHub vpnbaz
+  type: ss
+  server: 15.204.247.244
+  port: 4444
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
+- name: NodeHub ًںڈ³ï¸ڈ
+  type: ss
+  server: 135.148.42.13
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+- name: NodeHub 🇺🇸 US-185.230.230.18-0146
+  type: ss
+  server: 185.230.230.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NodeHub SS-38
+  type: ss
+  server: 38.107.226.107
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NodeHub کانال تلگرامی ما _@
+  type: ss
+  server: 38.107.226.194
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NodeHub SS-38_1
+  type: ss
+  server: 38.107.226.39
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NodeHub 🇺🇸 US-45.86.51.18-0150
+  type: ss
+  server: 45.86.51.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NodeHub VLESS-98
+  type: vless
+  server: 98.89.14.169
+  port: 443
+  uuid: 684b4a1c-8c5d-4ef1-9f26-6a0e590de6f6
+  tls: true
+  network: ws
+  sni: aws62-3802.ir-learn.com
+  servername: aws62-3802.ir-learn.com
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=rm5y0m8pcllujh5rhtyr17anvv0lny9cqadgy4chzjlqyqdp58c7u9k92yrdz1db
+- name: NodeHub SS-172_1
+  type: ss
+  server: 172.111.38.241
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NodeHub SS-216_1
+  type: ss
+  server: 216.106.176.109
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 'NodeHub Channel :'
+  type: ss
+  server: 38.107.226.140
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NodeHub SS-38_2
+  type: ss
+  server: 38.86.135.113
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NodeHub ًں‡؛ًں‡¸249813
+  type: ss
+  server: 142.202.49.98
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NodeHub SS-23_2
+  type: ss
+  server: 23.154.136.231
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NodeHub 🇺🇸 US | | F25C32
   type: vmess
-  server: 104.21.0.1
+  server: 104.17.147.222
   port: 80
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
@@ -54,7 +167,7 @@ proxies:
   tls: false
   network: ws
   ws-opts:
-    path: /ws
+    path: /ws?ed=2048
     headers:
       Host: vmess.lbw666.dpdns.org
 - name: NodeHub 🇺🇸 US | | 80A18F
@@ -70,9 +183,9 @@ proxies:
     path: /ws?ed=2048
     headers:
       Host: vmess.lbw666.dpdns.org
-- name: NodeHub 🇺🇸 US | | 21FE1C
+- name: NodeHub 🇺🇸 US | | 3353B7
   type: vmess
-  server: 172.66.0.1
+  server: 172.66.203.67
   port: 443
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
@@ -80,25 +193,12 @@ proxies:
   tls: true
   network: ws
   ws-opts:
-    path: /ws
+    path: /ws?ed=2048
     headers:
       Host: vmess.lbw666.dpdns.org
-- name: NodeHub 🇺🇸 US | | 125CAC
+- name: NodeHub 🇺🇸 US | | 8B8136
   type: vmess
-  server: 104.16.0.1
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: NodeHub 🇺🇸 US | | 585C7C
-  type: vmess
-  server: 104.18.0.1
+  server: 104.17.0.1
   port: 80
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
@@ -122,6 +222,183 @@ proxies:
     path: /
     headers:
       Host: site.check-looks.space
+- name: NodeHub 🇺🇸 US | | F7EAED
+  type: vmess
+  server: 104.21.0.1
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: NodeHub Channel :_1
+  type: vmess
+  server: 67.220.95.3
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+- name: NodeHub 🇺🇸 US | | C972B5
+  type: vmess
+  server: 104.17.0.1
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: NodeHub 🇺🇸 US | | 924ABF
+  type: vmess
+  server: 104.24.0.1
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: NodeHub 🇨🇦 CA | | 213182
+  type: vmess
+  server: 188.114.96.3
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: NodeHub 🇺🇸 US | | 51C037
+  type: vmess
+  server: 104.17.77.77
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: NodeHub 🇺🇸 US | | 9B50E7
+  type: vmess
+  server: 172.67.84.174
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: NodeHub 🇺🇸 US | | 948F37
+  type: vmess
+  server: 172.64.147.239
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: NodeHub 🇺🇸 US | | C7986A
+  type: vmess
+  server: 104.21.57.84
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: NodeHub 🇺🇸 US | | 738F81
+  type: vmess
+  server: 104.21.91.53
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: NodeHub 🇺🇸 US | | F60DB5
+  type: vmess
+  server: 172.64.155.209
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: NodeHub 🇺🇸 US | | C6BB00
+  type: vmess
+  server: 104.18.19.2
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: NodeHub ًں‡؛ًں‡¸23
+  type: vless
+  server: 162.159.249.219
+  port: 443
+  uuid: b538377e-c372-414d-bd02-becfed21852f
+  tls: true
+  network: ws
+  sni: shazam.wbciran.com
+  servername: shazam.wbciran.com
+  ws-opts:
+    path: /usJ7vui
+    headers:
+      Host: shazam.wbciran.com
+- name: NodeHub SS-15
+  type: ss
+  server: 15.204.247.124
+  port: 2375
+  cipher: aes-256-gcm
+  password: faBAoD54k87UJG7
+- name: NodeHub SS-15_1
+  type: ss
+  server: 15.204.247.206
+  port: 4444
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
 proxy-groups:
 - name: NodeHub - 🚀 节点选择
   type: select
@@ -129,51 +406,126 @@ proxy-groups:
   - NodeHub - ♻️ 自动选择
   - NodeHub - 🔮 故障转移
   - DIRECT
-  - NodeHub SS-15
-  - NodeHub تو
-  - NodeHub تو_1
-  - NodeHub تو_2
-  - NodeHub 🇺🇸 US | | F7EAED
+  - NodeHub SS-23
+  - NodeHub SS-67
+  - NodeHub SS-23_1
+  - NodeHub SS-172
+  - NodeHub SS-142
+  - NodeHub SS-66
+  - NodeHub SS-67_1
+  - NodeHub SS-216
+  - NodeHub vpnbaz
+  - NodeHub ًںڈ³ï¸ڈ
+  - NodeHub 🇺🇸 US-185.230.230.18-0146
+  - NodeHub SS-38
+  - NodeHub کانال تلگرامی ما _@
+  - NodeHub SS-38_1
+  - NodeHub 🇺🇸 US-45.86.51.18-0150
+  - NodeHub VLESS-98
+  - NodeHub SS-172_1
+  - NodeHub SS-216_1
+  - 'NodeHub Channel :'
+  - NodeHub SS-38_2
+  - NodeHub ًں‡؛ًں‡¸249813
+  - NodeHub SS-23_2
+  - NodeHub 🇺🇸 US | | F25C32
   - NodeHub 🇺🇸 US | | 80A18F
-  - NodeHub 🇺🇸 US | | 21FE1C
-  - NodeHub 🇺🇸 US | | 125CAC
-  - NodeHub 🇺🇸 US | | 585C7C
+  - NodeHub 🇺🇸 US | | 3353B7
+  - NodeHub 🇺🇸 US | | 8B8136
   - NodeHub VLESS-188
+  - NodeHub 🇺🇸 US | | F7EAED
+  - NodeHub Channel :_1
+  - NodeHub 🇺🇸 US | | C972B5
+  - NodeHub 🇺🇸 US | | 924ABF
+  - NodeHub 🇨🇦 CA | | 213182
+  - NodeHub 🇺🇸 US | | 51C037
+  - NodeHub 🇺🇸 US | | 9B50E7
+  - NodeHub 🇺🇸 US | | 948F37
+  - NodeHub 🇺🇸 US | | C7986A
+  - NodeHub 🇺🇸 US | | 738F81
+  - NodeHub 🇺🇸 US | | F60DB5
+  - NodeHub 🇺🇸 US | | C6BB00
+  - NodeHub ًں‡؛ًں‡¸23
+  - NodeHub SS-15
+  - NodeHub SS-15_1
 - name: NodeHub - ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies: &id001
-  - NodeHub SS-15
-  - NodeHub تو
-  - NodeHub تو_1
-  - NodeHub تو_2
-  - NodeHub 🇺🇸 US | | F7EAED
+  - NodeHub SS-23
+  - NodeHub SS-67
+  - NodeHub SS-23_1
+  - NodeHub SS-172
+  - NodeHub SS-142
+  - NodeHub SS-66
+  - NodeHub SS-67_1
+  - NodeHub SS-216
+  - NodeHub vpnbaz
+  - NodeHub ًںڈ³ï¸ڈ
+  - NodeHub 🇺🇸 US-185.230.230.18-0146
+  - NodeHub SS-38
+  - NodeHub کانال تلگرامی ما _@
+  - NodeHub SS-38_1
+  - NodeHub 🇺🇸 US-45.86.51.18-0150
+  - NodeHub VLESS-98
+  - NodeHub SS-172_1
+  - NodeHub SS-216_1
+  - 'NodeHub Channel :'
+  - NodeHub SS-38_2
+  - NodeHub ًں‡؛ًں‡¸249813
+  - NodeHub SS-23_2
+  - NodeHub 🇺🇸 US | | F25C32
   - NodeHub 🇺🇸 US | | 80A18F
-  - NodeHub 🇺🇸 US | | 21FE1C
-  - NodeHub 🇺🇸 US | | 125CAC
-  - NodeHub 🇺🇸 US | | 585C7C
+  - NodeHub 🇺🇸 US | | 3353B7
+  - NodeHub 🇺🇸 US | | 8B8136
   - NodeHub VLESS-188
+  - NodeHub 🇺🇸 US | | F7EAED
+  - NodeHub Channel :_1
+  - NodeHub 🇺🇸 US | | C972B5
+  - NodeHub 🇺🇸 US | | 924ABF
+  - NodeHub 🇨🇦 CA | | 213182
+  - NodeHub 🇺🇸 US | | 51C037
+  - NodeHub 🇺🇸 US | | 9B50E7
+  - NodeHub 🇺🇸 US | | 948F37
+  - NodeHub 🇺🇸 US | | C7986A
+  - NodeHub 🇺🇸 US | | 738F81
+  - NodeHub 🇺🇸 US | | F60DB5
+  - NodeHub 🇺🇸 US | | C6BB00
+  - NodeHub ًں‡؛ًں‡¸23
+  - NodeHub SS-15
+  - NodeHub SS-15_1
 - name: NodeHub - 🔮 故障转移
   type: fallback
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies: *id001
-- name: NodeHub - 🐌 低速节点
+- name: NodeHub - 🌍 CA
   type: select
   proxies:
   - NodeHub - 🚀 节点选择
-  - NodeHub SS-15
-  - NodeHub تو
-  - NodeHub تو_1
-  - NodeHub تو_2
-  - NodeHub 🇺🇸 US | | F7EAED
+  - NodeHub 🇨🇦 CA | | 213182
+- name: NodeHub - 🌍 US
+  type: select
+  proxies:
+  - NodeHub - 🚀 节点选择
+  - NodeHub 🇺🇸 US-185.230.230.18-0146
+  - NodeHub 🇺🇸 US-45.86.51.18-0150
+  - NodeHub 🇺🇸 US | | F25C32
   - NodeHub 🇺🇸 US | | 80A18F
-  - NodeHub 🇺🇸 US | | 21FE1C
-  - NodeHub 🇺🇸 US | | 125CAC
-  - NodeHub 🇺🇸 US | | 585C7C
-  - NodeHub VLESS-188
+  - NodeHub 🇺🇸 US | | 3353B7
+  - NodeHub 🇺🇸 US | | 8B8136
+  - NodeHub 🇺🇸 US | | F7EAED
+  - NodeHub 🇺🇸 US | | C972B5
+  - NodeHub 🇺🇸 US | | 924ABF
+  - NodeHub 🇺🇸 US | | 51C037
+  - NodeHub 🇺🇸 US | | 9B50E7
+  - NodeHub 🇺🇸 US | | 948F37
+  - NodeHub 🇺🇸 US | | C7986A
+  - NodeHub 🇺🇸 US | | 738F81
+  - NodeHub 🇺🇸 US | | F60DB5
+  - NodeHub 🇺🇸 US | | C6BB00
 rules:
 - DOMAIN-SUFFIX,google.com,🚀 节点选择
 - DOMAIN-SUFFIX,googleapis.com,🚀 节点选择
